@@ -1,0 +1,197 @@
+import { describe, expect, it, beforeAll, afterAll } from "vitest";
+import { openDatabase, type SqliteDatabase } from "@/lib/db/connection";
+import { seedDatabase } from "@/lib/db/ensure-seeded";
+import {
+  buildFtsQuery,
+  getFilterFacets,
+  getFormationDetail,
+  queryFormations,
+  queryFormationsGeoJson,
+  upsertFormationsBatch,
+} from "@/lib/db/repository";
+
+describe("SQLite R-Tree spatial & FTS5 formation repository", () => {
+  let db: SqliteDatabase;
+
+  beforeAll(async () => {
+    db = openDatabase(":memory:");
+    const res = await seedDatabase(db, { force: true });
+    expect(res.upserted).toBeGreaterThan(150);
+  });
+
+  afterAll(() => {
+    db.close();
+  });
+
+  it("returns only formations within radius sorted nearest-first and tracks nationalCount separately", () => {
+    // Bandung City Center
+    const bandungLat = -6.9175;
+    const bandungLng = 107.6191;
+
+    const withoutNat = queryFormations(db, {
+      lat: bandungLat,
+      lng: bandungLng,
+      radiusKm: 25,
+      includeNational: false,
+      sort: "nearest",
+    });
+
+    expect(withoutNat.total).toBeGreaterThan(0);
+    expect(withoutNat.nationalCount).toBeGreaterThan(0);
+    expect(
+      withoutNat.items.every(
+        (item) =>
+          item.geo_precision !== "national" &&
+          item.distance_km != null &&
+          item.distance_km <= 25
+      )
+    ).toBe(true);
+
+    // Check ascending distance sort
+    for (let i = 1; i < withoutNat.items.length; i++) {
+      expect(withoutNat.items[i].distance_km!).toBeGreaterThanOrEqual(
+        withoutNat.items[i - 1].distance_km!
+      );
+    }
+
+    const withNat = queryFormations(db, {
+      lat: bandungLat,
+      lng: bandungLng,
+      radiusKm: 25,
+      includeNational: true,
+      sort: "nearest",
+      limit: 100,
+    });
+
+    expect(withNat.total).toBe(withoutNat.total + withoutNat.nationalCount);
+    expect(withNat.items.some((item) => item.geo_precision === "national")).toBe(true);
+  });
+
+  it("supports FTS5 search with special punctuation without SQL syntax errors", () => {
+    expect(buildFtsQuery("S-1 Teknik (Informatika) + C++")).toBe(
+      '"Teknik"* "Informatika"*'
+    );
+
+    const res = queryFormations(db, {
+      q: "S-1 Pranata Komputer (Bandung)",
+    });
+    expect(res.total).toBeGreaterThan(0);
+    expect(
+      res.items.some((i) => i.jabatan_nm.toLowerCase().includes("pranata komputer"))
+    ).toBe(true);
+  });
+
+  it("sorts by lowest_competition (highest chance) with nulls last", () => {
+    const res = queryFormations(db, {
+      sort: "lowest_competition",
+      limit: 100,
+    });
+    expect(res.items.length).toBeGreaterThan(10);
+
+    let seenNull = false;
+    for (let i = 0; i < res.items.length; i++) {
+      const r = res.items[i].rasio_persaingan;
+      if (r == null) {
+        seenNull = true;
+      } else {
+        expect(seenNull).toBe(false);
+        if (i > 0 && res.items[i - 1].rasio_persaingan != null) {
+          expect(r).toBeGreaterThanOrEqual(res.items[i - 1].rasio_persaingan!);
+        }
+      }
+    }
+  });
+
+  it("returns GeoJSON points excluding national rows and exposes sibling formations in detail", () => {
+    const geo = queryFormationsGeoJson(db, { jenisPengadaan: "CPNS" });
+    expect(geo.type).toBe("FeatureCollection");
+    expect(geo.features.length).toBeGreaterThan(20);
+    expect(
+      geo.features.every((f) => f.properties.geo_precision !== "national")
+    ).toBe(true);
+
+    // RSUD Dr. Soetomo Surabaya has 3 stacked formations at exact same coordinates
+    const soetomoList = queryFormations(db, { q: "Soetomo" });
+    expect(soetomoList.items.length).toBeGreaterThanOrEqual(2);
+    const detail = getFormationDetail(db, String(soetomoList.items[0].id));
+    expect(detail).not.toBeNull();
+    expect(detail!.same_location_formations.length).toBeGreaterThanOrEqual(2);
+
+    const facets = getFilterFacets(db);
+    expect(facets.jenjang).toContain("S-1");
+    expect(facets.jenisPengadaan).toContain("CPNS");
+  });
+
+  it("preserves row IDs across replaceAll syncs and resolves detail by immutable formasi_id UUID", () => {
+    const tempDb = openDatabase(":memory:");
+    try {
+      const baseRec = {
+        formasi_id: "uuid-unej-umum",
+        event_id: "ev-2026",
+        nama_event: "Seleksi CASN Nasional 2026",
+        tahun: 2026,
+        jenis_pengadaan: "CPNS",
+        instansi_id: null,
+        ins_nm: "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+        instansi_kategori: "pusat" as const,
+        jabatan_nm: "Perawat Terampil",
+        jenis_formasi_nm: "UMUM",
+        lokasi_nm: "221 | Universitas Jember | Biro Keuangan dan Umum | RSPTN",
+        pendidikan: ["D-III KEPERAWATAN"],
+        jenjang: ["D-III"],
+        group_pendidikan: "Diploma III",
+        jumlah_formasi: 9,
+        jumlah_pelamar: null,
+        rasio_persaingan: null,
+        tingkat_persaingan: "belum_tersedia" as const,
+        gaji_min: 2500000,
+        gaji_max: 6000000,
+        usia_min: 18,
+        usia_max: 35,
+        is_butuh_str: true,
+        disable_allowed: false,
+        persyaratan: [],
+        deskripsi_jabatan: null,
+        sscasn_url: "https://sscasn.bkn.go.id/daftar-formasi/",
+        lat: -8.1649,
+        lng: 113.7169,
+        geo_precision: "exact_unit" as const,
+        geo_label: "Universitas Jember (Unej), Kab. Jember",
+        provinsi_nm: "Jawa Timur",
+        kabkota_nm: "Kab. Jember",
+        source_type: "sscasn_api" as const,
+        updated_at: new Date().toISOString(),
+      };
+
+      const staleRec = {
+        ...baseRec,
+        formasi_id: "uuid-stale-removed",
+        jabatan_nm: "Removed Role",
+      };
+
+      upsertFormationsBatch(tempDb, [baseRec, staleRec], {
+        sourceType: "sscasn_api",
+        replaceAll: true,
+      });
+
+      const before = getFormationDetail(tempDb, "uuid-unej-umum");
+      expect(before).not.toBeNull();
+      const originalRowId = before!.id;
+
+      // Second replaceAll sync removes staleRec but MUST keep originalRowId for uuid-unej-umum
+      upsertFormationsBatch(tempDb, [{ ...baseRec, jumlah_formasi: 10 }], {
+        sourceType: "sscasn_api",
+        replaceAll: true,
+      });
+
+      const after = getFormationDetail(tempDb, "uuid-unej-umum");
+      expect(after).not.toBeNull();
+      expect(after!.id).toBe(originalRowId);
+      expect(after!.jumlah_formasi).toBe(10);
+      expect(after!.lokasi_nm).toContain("Universitas Jember");
+      expect(getFormationDetail(tempDb, "uuid-stale-removed")).toBeNull();
+    } finally {
+      tempDb.close();
+    }
+  });
+});

@@ -1,0 +1,16 @@
+services:
+  casnmap:
+    build: .
+    container_name: casnmap
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - DATABASE_PATH=/app/data/casnmap.db
+      - SSCASN_API_ORIGIN=https://api-rekrutmen.bkn.go.id
+      - SSCASN_AUTO_REFRESH_MINUTES=15
+    volumes:
+      - casnmap_data:/app/data
+
+volumes:
+  casnmap_data:

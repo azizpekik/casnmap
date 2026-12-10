@@ -1,0 +1,92 @@
+import { z } from "zod";
+import type { SearchFilters } from "@/types/formation";
+
+const optionalNumber = z
+  .string()
+  .optional()
+  .transform((val) => {
+    if (val == null || val.trim() === "") return undefined;
+    const n = Number(val);
+    return Number.isFinite(n) ? n : undefined;
+  });
+
+const optionalBoolean = z
+  .string()
+  .optional()
+  .transform((val) => {
+    if (val == null || val.trim() === "") return undefined;
+    const s = val.trim().toLowerCase();
+    return s === "true" || s === "1" || s === "yes";
+  });
+
+const searchQuerySchema = z.object({
+  eventId: z.string().max(80).optional(),
+  q: z.string().max(160).optional(),
+  jenjang: z.string().max(40).optional(),
+  pendidikan: z.string().max(160).optional(),
+  jenisPengadaan: z.string().max(60).optional(),
+  jenisFormasi: z.string().max(80).optional(),
+  instansiKategori: z.enum(["pusat", "daerah"]).optional(),
+  insNm: z.string().max(160).optional(),
+  gajiMin: optionalNumber,
+  persaingan: z
+    .enum(["sepi", "sedang", "ketat", "sangat_ketat", "belum_tersedia"])
+    .optional(),
+  disableOnly: optionalBoolean,
+  lat: optionalNumber,
+  lng: optionalNumber,
+  radiusKm: optionalNumber,
+  includeNational: optionalBoolean,
+  bbox: z.string().optional(),
+  sort: z
+    .enum(["nearest", "lowest_competition", "highest_salary", "most_slots"])
+    .optional(),
+  page: optionalNumber,
+  limit: optionalNumber,
+});
+
+export function parseSearchFilters(searchParams: URLSearchParams): SearchFilters {
+  const rawObj: Record<string, string | undefined> = {};
+  for (const [key, value] of searchParams.entries()) {
+    if (value.trim() !== "") {
+      rawObj[key] = value.trim();
+    }
+  }
+
+  const parsed = searchQuerySchema.safeParse(rawObj);
+  if (!parsed.success) {
+    return {};
+  }
+
+  const d = parsed.data;
+  let bbox: [number, number, number, number] | undefined;
+  if (d.bbox) {
+    const parts = d.bbox.split(",").map(Number);
+    if (parts.length === 4 && parts.every(Number.isFinite)) {
+      bbox = [parts[0], parts[1], parts[2], parts[3]];
+    }
+  }
+
+  return {
+    eventId: d.eventId,
+    q: d.q,
+    jenjang: d.jenjang,
+    pendidikan: d.pendidikan,
+    jenisPengadaan: d.jenisPengadaan,
+    jenisFormasi: d.jenisFormasi,
+    instansiKategori: d.instansiKategori,
+    insNm: d.insNm,
+    gajiMin: d.gajiMin,
+    persaingan: d.persaingan,
+    disableOnly: d.disableOnly,
+    lat: d.lat,
+    lng: d.lng,
+    radiusKm:
+      d.radiusKm != null ? Math.min(500, Math.max(1, d.radiusKm)) : undefined,
+    includeNational: d.includeNational ?? false,
+    bbox,
+    sort: d.sort,
+    page: d.page != null ? Math.max(1, Math.floor(d.page)) : 1,
+    limit: d.limit != null ? Math.min(100, Math.max(1, Math.floor(d.limit))) : 30,
+  };
+}

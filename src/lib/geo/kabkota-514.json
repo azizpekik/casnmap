@@ -1,0 +1,6520 @@
+[
+  {
+    "name": "Kab. Simeulue",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 2.6167,
+    "lng": 96.0833,
+    "aliases": [
+      "simeulue",
+      "kabupaten simeulue",
+      "kab. simeulue",
+      "kab simeulue"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Singkil",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 2.4167,
+    "lng": 97.9167,
+    "aliases": [
+      "aceh singkil",
+      "kabupaten aceh singkil",
+      "kab. aceh singkil",
+      "kab aceh singkil"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Selatan",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 3.1667,
+    "lng": 97.4167,
+    "aliases": [
+      "aceh selatan",
+      "kabupaten aceh selatan",
+      "kab. aceh selatan",
+      "kab aceh selatan"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Tenggara",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 3.3667,
+    "lng": 97.7,
+    "aliases": [
+      "aceh tenggara",
+      "kabupaten aceh tenggara",
+      "kab. aceh tenggara",
+      "kab aceh tenggara"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Timur",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.6333,
+    "lng": 97.6333,
+    "aliases": [
+      "aceh timur",
+      "kabupaten aceh timur",
+      "kab. aceh timur",
+      "kab aceh timur"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Tengah",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.51,
+    "lng": 96.855,
+    "aliases": [
+      "aceh tengah",
+      "kabupaten aceh tengah",
+      "kab. aceh tengah",
+      "kab aceh tengah"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Barat",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.45,
+    "lng": 96.1667,
+    "aliases": [
+      "aceh barat",
+      "kabupaten aceh barat",
+      "kab. aceh barat",
+      "kab aceh barat"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Besar",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 5.3833,
+    "lng": 95.5167,
+    "aliases": [
+      "aceh besar",
+      "kabupaten aceh besar",
+      "kab. aceh besar",
+      "kab aceh besar"
+    ]
+  },
+  {
+    "name": "Kab. Pidie",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 5.08,
+    "lng": 96.11,
+    "aliases": [
+      "pidie",
+      "kabupaten pidie",
+      "kab. pidie",
+      "kab pidie"
+    ]
+  },
+  {
+    "name": "Kab. Bireuen",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 5.0833,
+    "lng": 96.5833,
+    "aliases": [
+      "bireuen",
+      "kabupaten bireuen",
+      "kab. bireuen",
+      "kab bireuen"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Utara",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.97,
+    "lng": 97.14,
+    "aliases": [
+      "aceh utara",
+      "kabupaten aceh utara",
+      "kab. aceh utara",
+      "kab aceh utara"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Barat Daya",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 3.8333,
+    "lng": 96.8833,
+    "aliases": [
+      "aceh barat daya",
+      "kabupaten aceh barat daya",
+      "kab. aceh barat daya",
+      "kab aceh barat daya"
+    ]
+  },
+  {
+    "name": "Kab. Gayo Lues",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 3.95,
+    "lng": 97.39,
+    "aliases": [
+      "gayo lues",
+      "kabupaten gayo lues",
+      "kab. gayo lues",
+      "kab gayo lues"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Tamiang",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.25,
+    "lng": 97.9667,
+    "aliases": [
+      "aceh tamiang",
+      "kabupaten aceh tamiang",
+      "kab. aceh tamiang",
+      "kab aceh tamiang"
+    ]
+  },
+  {
+    "name": "Kab. Nagan Raya",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.1667,
+    "lng": 96.5167,
+    "aliases": [
+      "nagan raya",
+      "kabupaten nagan raya",
+      "kab. nagan raya",
+      "kab nagan raya"
+    ]
+  },
+  {
+    "name": "Kab. Aceh Jaya",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.86,
+    "lng": 95.64,
+    "aliases": [
+      "aceh jaya",
+      "kabupaten aceh jaya",
+      "kab. aceh jaya",
+      "kab aceh jaya"
+    ]
+  },
+  {
+    "name": "Kab. Bener Meriah",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 4.7302,
+    "lng": 96.8616,
+    "aliases": [
+      "bener meriah",
+      "kabupaten bener meriah",
+      "kab. bener meriah",
+      "kab bener meriah"
+    ]
+  },
+  {
+    "name": "Kab. Pidie Jaya",
+    "provinsi": "Aceh",
+    "type": "kab",
+    "lat": 5.15,
+    "lng": 96.2167,
+    "aliases": [
+      "pidie jaya",
+      "kabupaten pidie jaya",
+      "kab. pidie jaya",
+      "kab pidie jaya"
+    ]
+  },
+  {
+    "name": "Kota Banda Aceh",
+    "provinsi": "Aceh",
+    "type": "kota",
+    "lat": 5.5417,
+    "lng": 95.3333,
+    "aliases": [
+      "banda aceh",
+      "kota banda aceh"
+    ]
+  },
+  {
+    "name": "Kota Sabang",
+    "provinsi": "Aceh",
+    "type": "kota",
+    "lat": 5.8216,
+    "lng": 95.3109,
+    "aliases": [
+      "sabang",
+      "kota sabang"
+    ]
+  },
+  {
+    "name": "Kota Langsa",
+    "provinsi": "Aceh",
+    "type": "kota",
+    "lat": 4.47,
+    "lng": 97.93,
+    "aliases": [
+      "langsa",
+      "kota langsa"
+    ]
+  },
+  {
+    "name": "Kota Lhokseumawe",
+    "provinsi": "Aceh",
+    "type": "kota",
+    "lat": 5.1333,
+    "lng": 97.0667,
+    "aliases": [
+      "lhokseumawe",
+      "kota lhokseumawe"
+    ]
+  },
+  {
+    "name": "Kota Subulussalam",
+    "provinsi": "Aceh",
+    "type": "kota",
+    "lat": 2.75,
+    "lng": 97.9333,
+    "aliases": [
+      "subulussalam",
+      "kota subulussalam"
+    ]
+  },
+  {
+    "name": "Kab. Nias",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.0333,
+    "lng": 97.7667,
+    "aliases": [
+      "nias",
+      "kabupaten nias",
+      "kab. nias",
+      "kab nias"
+    ]
+  },
+  {
+    "name": "Kab. Mandailing Natal",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 0.7838,
+    "lng": 99.2549,
+    "aliases": [
+      "mandailing natal",
+      "kabupaten mandailing natal",
+      "kab. mandailing natal",
+      "kab mandailing natal"
+    ]
+  },
+  {
+    "name": "Kab. Tapanuli Selatan",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.5167,
+    "lng": 99.25,
+    "aliases": [
+      "tapanuli selatan",
+      "kabupaten tapanuli selatan",
+      "kab. tapanuli selatan",
+      "kab tapanuli selatan"
+    ]
+  },
+  {
+    "name": "Kab. Tapanuli Tengah",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.9,
+    "lng": 98.6667,
+    "aliases": [
+      "tapanuli tengah",
+      "kabupaten tapanuli tengah",
+      "kab. tapanuli tengah",
+      "kab tapanuli tengah"
+    ]
+  },
+  {
+    "name": "Kab. Tapanuli Utara",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.0028,
+    "lng": 99.0707,
+    "aliases": [
+      "tapanuli utara",
+      "kabupaten tapanuli utara",
+      "kab. tapanuli utara",
+      "kab tapanuli utara"
+    ]
+  },
+  {
+    "name": "Kab. Toba Samosir",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.3979,
+    "lng": 99.2168,
+    "aliases": [
+      "toba samosir",
+      "kabupaten toba samosir",
+      "kab. toba samosir",
+      "kab toba samosir"
+    ]
+  },
+  {
+    "name": "Kab. Labuhan Batu",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.2667,
+    "lng": 100.1,
+    "aliases": [
+      "labuhan batu",
+      "kabupaten labuhan batu",
+      "kab. labuhan batu",
+      "kab labuhan batu"
+    ]
+  },
+  {
+    "name": "Kab. Asahan",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.7833,
+    "lng": 99.55,
+    "aliases": [
+      "asahan",
+      "kabupaten asahan",
+      "kab. asahan",
+      "kab asahan"
+    ]
+  },
+  {
+    "name": "Kab. Simalungun",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.9,
+    "lng": 99,
+    "aliases": [
+      "simalungun",
+      "kabupaten simalungun",
+      "kab. simalungun",
+      "kab simalungun"
+    ]
+  },
+  {
+    "name": "Kab. Dairi",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.8667,
+    "lng": 98.2333,
+    "aliases": [
+      "dairi",
+      "kabupaten dairi",
+      "kab. dairi",
+      "kab dairi"
+    ]
+  },
+  {
+    "name": "Kab. Karo",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 3.1167,
+    "lng": 98.3,
+    "aliases": [
+      "karo",
+      "kabupaten karo",
+      "kab. karo",
+      "kab karo"
+    ]
+  },
+  {
+    "name": "Kab. Deli Serdang",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 3.4167,
+    "lng": 98.6667,
+    "aliases": [
+      "deli serdang",
+      "kabupaten deli serdang",
+      "kab. deli serdang",
+      "kab deli serdang"
+    ]
+  },
+  {
+    "name": "Kab. Langkat",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 3.7167,
+    "lng": 98.2167,
+    "aliases": [
+      "langkat",
+      "kabupaten langkat",
+      "kab. langkat",
+      "kab langkat"
+    ]
+  },
+  {
+    "name": "Kab. Nias Selatan",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 0.77,
+    "lng": 97.75,
+    "aliases": [
+      "nias selatan",
+      "kabupaten nias selatan",
+      "kab. nias selatan",
+      "kab nias selatan"
+    ]
+  },
+  {
+    "name": "Kab. Humbang Hasundutan",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.2655,
+    "lng": 98.5038,
+    "aliases": [
+      "humbang hasundutan",
+      "kabupaten humbang hasundutan",
+      "kab. humbang hasundutan",
+      "kab humbang hasundutan"
+    ]
+  },
+  {
+    "name": "Kab. Pakpak Bharat",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.5667,
+    "lng": 98.2833,
+    "aliases": [
+      "pakpak bharat",
+      "kabupaten pakpak bharat",
+      "kab. pakpak bharat",
+      "kab pakpak bharat"
+    ]
+  },
+  {
+    "name": "Kab. Samosir",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.6402,
+    "lng": 98.7152,
+    "aliases": [
+      "samosir",
+      "kabupaten samosir",
+      "kab. samosir",
+      "kab samosir"
+    ]
+  },
+  {
+    "name": "Kab. Serdang Bedagai",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 3.3667,
+    "lng": 99.0333,
+    "aliases": [
+      "serdang bedagai",
+      "kabupaten serdang bedagai",
+      "kab. serdang bedagai",
+      "kab serdang bedagai"
+    ]
+  },
+  {
+    "name": "Kab. Batu Bara",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 3.1617,
+    "lng": 99.5265,
+    "aliases": [
+      "batu bara",
+      "kabupaten batu bara",
+      "kab. batu bara",
+      "kab batu bara"
+    ]
+  },
+  {
+    "name": "Kab. Padang Lawas Utara",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.4601,
+    "lng": 99.6735,
+    "aliases": [
+      "padang lawas utara",
+      "kabupaten padang lawas utara",
+      "kab. padang lawas utara",
+      "kab padang lawas utara"
+    ]
+  },
+  {
+    "name": "Kab. Padang Lawas",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.4468,
+    "lng": 99.9921,
+    "aliases": [
+      "padang lawas",
+      "kabupaten padang lawas",
+      "kab. padang lawas",
+      "kab padang lawas"
+    ]
+  },
+  {
+    "name": "Kab. Labuhan Batu Selatan",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.983,
+    "lng": 100.0976,
+    "aliases": [
+      "labuhan batu selatan",
+      "kabupaten labuhan batu selatan",
+      "kab. labuhan batu selatan",
+      "kab labuhan batu selatan"
+    ]
+  },
+  {
+    "name": "Kab. Labuhan Batu Utara",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 2.3335,
+    "lng": 99.6378,
+    "aliases": [
+      "labuhan batu utara",
+      "kabupaten labuhan batu utara",
+      "kab. labuhan batu utara",
+      "kab labuhan batu utara"
+    ]
+  },
+  {
+    "name": "Kab. Nias Utara",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.3304,
+    "lng": 97.3196,
+    "aliases": [
+      "nias utara",
+      "kabupaten nias utara",
+      "kab. nias utara",
+      "kab nias utara"
+    ]
+  },
+  {
+    "name": "Kab. Nias Barat",
+    "provinsi": "Sumatera Utara",
+    "type": "kab",
+    "lat": 1.0597,
+    "lng": 97.5861,
+    "aliases": [
+      "nias barat",
+      "kabupaten nias barat",
+      "kab. nias barat",
+      "kab nias barat"
+    ]
+  },
+  {
+    "name": "Kota Sibolga",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 1.7333,
+    "lng": 98.8,
+    "aliases": [
+      "sibolga",
+      "kota sibolga"
+    ]
+  },
+  {
+    "name": "Kota Tanjung Balai",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 2.9583,
+    "lng": 99.7917,
+    "aliases": [
+      "tanjung balai",
+      "kota tanjung balai"
+    ]
+  },
+  {
+    "name": "Kota Pematang Siantar",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 2.9667,
+    "lng": 99.05,
+    "aliases": [
+      "pematang siantar",
+      "kota pematang siantar"
+    ]
+  },
+  {
+    "name": "Kota Tebing Tinggi",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 3.325,
+    "lng": 99.1417,
+    "aliases": [
+      "tebing tinggi",
+      "kota tebing tinggi"
+    ]
+  },
+  {
+    "name": "Kota Medan",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 3.65,
+    "lng": 98.6667,
+    "aliases": [
+      "medan",
+      "kota medan"
+    ]
+  },
+  {
+    "name": "Kota Binjai",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 3.8,
+    "lng": 108.2333,
+    "aliases": [
+      "binjai",
+      "kota binjai"
+    ]
+  },
+  {
+    "name": "Kota Padang Sidempuan",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 1.3738,
+    "lng": 99.2684,
+    "aliases": [
+      "padang sidempuan",
+      "kota padang sidempuan"
+    ]
+  },
+  {
+    "name": "Kota Gunungsitoli",
+    "provinsi": "Sumatera Utara",
+    "type": "kota",
+    "lat": 1.3273,
+    "lng": 97.5502,
+    "aliases": [
+      "gunungsitoli",
+      "kota gunungsitoli"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Mentawai",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": 1.9892,
+    "lng": 99.5189,
+    "aliases": [
+      "kepulauan mentawai",
+      "kabupaten kepulauan mentawai",
+      "kab. kepulauan mentawai",
+      "kab kepulauan mentawai",
+      "kep. mentawai"
+    ]
+  },
+  {
+    "name": "Kab. Pesisir Selatan",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -1.5833,
+    "lng": 100.85,
+    "aliases": [
+      "pesisir selatan",
+      "kabupaten pesisir selatan",
+      "kab. pesisir selatan",
+      "kab pesisir selatan"
+    ]
+  },
+  {
+    "name": "Kab. Solok",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -0.9667,
+    "lng": 100.8167,
+    "aliases": [
+      "solok",
+      "kabupaten solok",
+      "kab. solok",
+      "kab solok"
+    ]
+  },
+  {
+    "name": "Kab. Sijunjung",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -1.1827,
+    "lng": 101.6056,
+    "aliases": [
+      "sijunjung",
+      "kabupaten sijunjung",
+      "kab. sijunjung",
+      "kab sijunjung"
+    ]
+  },
+  {
+    "name": "Kab. Tanah Datar",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -0.4555,
+    "lng": 100.5771,
+    "aliases": [
+      "tanah datar",
+      "kabupaten tanah datar",
+      "kab. tanah datar",
+      "kab tanah datar"
+    ]
+  },
+  {
+    "name": "Kab. Padang Pariaman",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -0.6,
+    "lng": 100.2833,
+    "aliases": [
+      "padang pariaman",
+      "kabupaten padang pariaman",
+      "kab. padang pariaman",
+      "kab padang pariaman"
+    ]
+  },
+  {
+    "name": "Kab. Agam",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -0.25,
+    "lng": 100.1667,
+    "aliases": [
+      "agam",
+      "kabupaten agam",
+      "kab. agam",
+      "kab agam"
+    ]
+  },
+  {
+    "name": "Kab. Lima Puluh Kota",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -0.0168,
+    "lng": 100.5872,
+    "aliases": [
+      "lima puluh kota",
+      "kabupaten lima puluh kota",
+      "kab. lima puluh kota",
+      "kab lima puluh kota"
+    ]
+  },
+  {
+    "name": "Kab. Pasaman",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": 0.425,
+    "lng": 99.9461,
+    "aliases": [
+      "pasaman",
+      "kabupaten pasaman",
+      "kab. pasaman",
+      "kab pasaman"
+    ]
+  },
+  {
+    "name": "Kab. Solok Selatan",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -1.2333,
+    "lng": 101.417,
+    "aliases": [
+      "solok selatan",
+      "kabupaten solok selatan",
+      "kab. solok selatan",
+      "kab solok selatan"
+    ]
+  },
+  {
+    "name": "Kab. Dharmasraya",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": -1.05,
+    "lng": 101.367,
+    "aliases": [
+      "dharmasraya",
+      "kabupaten dharmasraya",
+      "kab. dharmasraya",
+      "kab dharmasraya"
+    ]
+  },
+  {
+    "name": "Kab. Pasaman Barat",
+    "provinsi": "Sumatera Barat",
+    "type": "kab",
+    "lat": 0.2815,
+    "lng": 99.5196,
+    "aliases": [
+      "pasaman barat",
+      "kabupaten pasaman barat",
+      "kab. pasaman barat",
+      "kab pasaman barat"
+    ]
+  },
+  {
+    "name": "Kota Padang",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.9833,
+    "lng": 100.45,
+    "aliases": [
+      "padang",
+      "kota padang"
+    ]
+  },
+  {
+    "name": "Kota Solok",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.7667,
+    "lng": 100.6167,
+    "aliases": [
+      "solok",
+      "kota solok"
+    ]
+  },
+  {
+    "name": "Kota Sawah Lunto",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.6,
+    "lng": 100.75,
+    "aliases": [
+      "sawah lunto",
+      "kota sawah lunto"
+    ]
+  },
+  {
+    "name": "Kota Padang Panjang",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.45,
+    "lng": 100.4333,
+    "aliases": [
+      "padang panjang",
+      "kota padang panjang"
+    ]
+  },
+  {
+    "name": "Kota Bukittinggi",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.275,
+    "lng": 100.375,
+    "aliases": [
+      "bukittinggi",
+      "kota bukittinggi"
+    ]
+  },
+  {
+    "name": "Kota Payakumbuh",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.2333,
+    "lng": 100.6333,
+    "aliases": [
+      "payakumbuh",
+      "kota payakumbuh"
+    ]
+  },
+  {
+    "name": "Kota Pariaman",
+    "provinsi": "Sumatera Barat",
+    "type": "kota",
+    "lat": -0.6268,
+    "lng": 100.1205,
+    "aliases": [
+      "pariaman",
+      "kota pariaman"
+    ]
+  },
+  {
+    "name": "Kab. Kuantan Singingi",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": -0.4753,
+    "lng": 101.4586,
+    "aliases": [
+      "kuantan singingi",
+      "kabupaten kuantan singingi",
+      "kab. kuantan singingi",
+      "kab kuantan singingi"
+    ]
+  },
+  {
+    "name": "Kab. Indragiri Hulu",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": -0.55,
+    "lng": 102.3167,
+    "aliases": [
+      "indragiri hulu",
+      "kabupaten indragiri hulu",
+      "kab. indragiri hulu",
+      "kab indragiri hulu"
+    ]
+  },
+  {
+    "name": "Kab. Indragiri Hilir",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": -0.3333,
+    "lng": 103.1667,
+    "aliases": [
+      "indragiri hilir",
+      "kabupaten indragiri hilir",
+      "kab. indragiri hilir",
+      "kab indragiri hilir"
+    ]
+  },
+  {
+    "name": "Kab. Pelalawan",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 0.2082,
+    "lng": 102.1861,
+    "aliases": [
+      "pelalawan",
+      "kabupaten pelalawan",
+      "kab. pelalawan",
+      "kab pelalawan"
+    ]
+  },
+  {
+    "name": "Kab. Siak",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 0.9745,
+    "lng": 102.0135,
+    "aliases": [
+      "siak",
+      "kabupaten siak",
+      "kab. siak",
+      "kab siak"
+    ]
+  },
+  {
+    "name": "Kab. Kampar",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 0.2344,
+    "lng": 101.2131,
+    "aliases": [
+      "kampar",
+      "kabupaten kampar",
+      "kab. kampar",
+      "kab kampar"
+    ]
+  },
+  {
+    "name": "Kab. Rokan Hulu",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 0.8833,
+    "lng": 100.4833,
+    "aliases": [
+      "rokan hulu",
+      "kabupaten rokan hulu",
+      "kab. rokan hulu",
+      "kab rokan hulu"
+    ]
+  },
+  {
+    "name": "Kab. Bengkalis",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 0.9838,
+    "lng": 102.5096,
+    "aliases": [
+      "bengkalis",
+      "kabupaten bengkalis",
+      "kab. bengkalis",
+      "kab bengkalis"
+    ]
+  },
+  {
+    "name": "Kab. Rokan Hilir",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 2.166,
+    "lng": 100.8251,
+    "aliases": [
+      "rokan hilir",
+      "kabupaten rokan hilir",
+      "kab. rokan hilir",
+      "kab rokan hilir"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Meranti",
+    "provinsi": "Riau",
+    "type": "kab",
+    "lat": 0.9749,
+    "lng": 102.6954,
+    "aliases": [
+      "kepulauan meranti",
+      "kabupaten kepulauan meranti",
+      "kab. kepulauan meranti",
+      "kab kepulauan meranti",
+      "kep. meranti"
+    ]
+  },
+  {
+    "name": "Kota Pekanbaru",
+    "provinsi": "Riau",
+    "type": "kota",
+    "lat": 0.5333,
+    "lng": 101.4667,
+    "aliases": [
+      "pekanbaru",
+      "kota pekanbaru"
+    ]
+  },
+  {
+    "name": "Kota Dumai",
+    "provinsi": "Riau",
+    "type": "kota",
+    "lat": 1.6159,
+    "lng": 101.4917,
+    "aliases": [
+      "dumai",
+      "kota dumai"
+    ]
+  },
+  {
+    "name": "Kab. Kerinci",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -2.0333,
+    "lng": 101.5333,
+    "aliases": [
+      "kerinci",
+      "kabupaten kerinci",
+      "kab. kerinci",
+      "kab kerinci"
+    ]
+  },
+  {
+    "name": "Kab. Merangin",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -2.0693,
+    "lng": 102.133,
+    "aliases": [
+      "merangin",
+      "kabupaten merangin",
+      "kab. merangin",
+      "kab merangin"
+    ]
+  },
+  {
+    "name": "Kab. Sarolangun",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -2.3,
+    "lng": 102.65,
+    "aliases": [
+      "sarolangun",
+      "kabupaten sarolangun",
+      "kab. sarolangun",
+      "kab sarolangun"
+    ]
+  },
+  {
+    "name": "Kab. Batang Hari",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -1.75,
+    "lng": 103.1167,
+    "aliases": [
+      "batang hari",
+      "kabupaten batang hari",
+      "kab. batang hari",
+      "kab batang hari"
+    ]
+  },
+  {
+    "name": "Kab. Muaro Jambi",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -1.5521,
+    "lng": 103.8216,
+    "aliases": [
+      "muaro jambi",
+      "kabupaten muaro jambi",
+      "kab. muaro jambi",
+      "kab muaro jambi"
+    ]
+  },
+  {
+    "name": "Kab. Tanjung Jabung Timur",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -1.132,
+    "lng": 103.6175,
+    "aliases": [
+      "tanjung jabung timur",
+      "kabupaten tanjung jabung timur",
+      "kab. tanjung jabung timur",
+      "kab tanjung jabung timur"
+    ]
+  },
+  {
+    "name": "Kab. Tanjung Jabung Barat",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -1.1544,
+    "lng": 103.244,
+    "aliases": [
+      "tanjung jabung barat",
+      "kabupaten tanjung jabung barat",
+      "kab. tanjung jabung barat",
+      "kab tanjung jabung barat"
+    ]
+  },
+  {
+    "name": "Kab. Tebo",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -1.4558,
+    "lng": 102.3747,
+    "aliases": [
+      "tebo",
+      "kabupaten tebo",
+      "kab. tebo",
+      "kab tebo"
+    ]
+  },
+  {
+    "name": "Kab. Bungo",
+    "provinsi": "Jambi",
+    "type": "kab",
+    "lat": -1.5022,
+    "lng": 101.96,
+    "aliases": [
+      "bungo",
+      "kabupaten bungo",
+      "kab. bungo",
+      "kab bungo"
+    ]
+  },
+  {
+    "name": "Kota Jambi",
+    "provinsi": "Jambi",
+    "type": "kota",
+    "lat": -1.6167,
+    "lng": 103.65,
+    "aliases": [
+      "jambi",
+      "kota jambi"
+    ]
+  },
+  {
+    "name": "Kota Sungai Penuh",
+    "provinsi": "Jambi",
+    "type": "kota",
+    "lat": -2.109,
+    "lng": 101.3217,
+    "aliases": [
+      "sungai penuh",
+      "kota sungai penuh"
+    ]
+  },
+  {
+    "name": "Kab. Ogan Komering Ulu",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -4.1333,
+    "lng": 104.0333,
+    "aliases": [
+      "ogan komering ulu",
+      "kabupaten ogan komering ulu",
+      "kab. ogan komering ulu",
+      "kab ogan komering ulu"
+    ]
+  },
+  {
+    "name": "Kab. Ogan Komering Ilir",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -3.3667,
+    "lng": 105.3667,
+    "aliases": [
+      "ogan komering ilir",
+      "kabupaten ogan komering ilir",
+      "kab. ogan komering ilir",
+      "kab ogan komering ilir"
+    ]
+  },
+  {
+    "name": "Kab. Muara Enim",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -4.2327,
+    "lng": 103.6141,
+    "aliases": [
+      "muara enim",
+      "kabupaten muara enim",
+      "kab. muara enim",
+      "kab muara enim"
+    ]
+  },
+  {
+    "name": "Kab. Lahat",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -3.7864,
+    "lng": 103.5428,
+    "aliases": [
+      "lahat",
+      "kabupaten lahat",
+      "kab. lahat",
+      "kab lahat"
+    ]
+  },
+  {
+    "name": "Kab. Musi Rawas",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -3.0833,
+    "lng": 103.2,
+    "aliases": [
+      "musi rawas",
+      "kabupaten musi rawas",
+      "kab. musi rawas",
+      "kab musi rawas"
+    ]
+  },
+  {
+    "name": "Kab. Musi Banyu Asin",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -2.4167,
+    "lng": 103.75,
+    "aliases": [
+      "musi banyu asin",
+      "kabupaten musi banyu asin",
+      "kab. musi banyu asin",
+      "kab musi banyu asin"
+    ]
+  },
+  {
+    "name": "Kab. Banyu Asin",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -2.8833,
+    "lng": 104.3831,
+    "aliases": [
+      "banyu asin",
+      "kabupaten banyu asin",
+      "kab. banyu asin",
+      "kab banyu asin"
+    ]
+  },
+  {
+    "name": "Kab. Ogan Komering Ulu Selatan",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -4.6573,
+    "lng": 104.0066,
+    "aliases": [
+      "ogan komering ulu selatan",
+      "kabupaten ogan komering ulu selatan",
+      "kab. ogan komering ulu selatan",
+      "kab ogan komering ulu selatan"
+    ]
+  },
+  {
+    "name": "Kab. Ogan Komering Ulu Timur",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -3.8568,
+    "lng": 104.7521,
+    "aliases": [
+      "ogan komering ulu timur",
+      "kabupaten ogan komering ulu timur",
+      "kab. ogan komering ulu timur",
+      "kab ogan komering ulu timur"
+    ]
+  },
+  {
+    "name": "Kab. Ogan Ilir",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -3.4319,
+    "lng": 104.6273,
+    "aliases": [
+      "ogan ilir",
+      "kabupaten ogan ilir",
+      "kab. ogan ilir",
+      "kab ogan ilir"
+    ]
+  },
+  {
+    "name": "Kab. Empat Lawang",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": 3.2267,
+    "lng": 99.0926,
+    "aliases": [
+      "empat lawang",
+      "kabupaten empat lawang",
+      "kab. empat lawang",
+      "kab empat lawang"
+    ]
+  },
+  {
+    "name": "Kab. Penukal Abab Lematang Ilir",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -3.2134,
+    "lng": 104.0872,
+    "aliases": [
+      "penukal abab lematang ilir",
+      "kabupaten penukal abab lematang ilir",
+      "kab. penukal abab lematang ilir",
+      "kab penukal abab lematang ilir"
+    ]
+  },
+  {
+    "name": "Kab. Musi Rawas Utara",
+    "provinsi": "Sumatera Selatan",
+    "type": "kab",
+    "lat": -2.4853,
+    "lng": 103.2935,
+    "aliases": [
+      "musi rawas utara",
+      "kabupaten musi rawas utara",
+      "kab. musi rawas utara",
+      "kab musi rawas utara"
+    ]
+  },
+  {
+    "name": "Kota Palembang",
+    "provinsi": "Sumatera Selatan",
+    "type": "kota",
+    "lat": -3,
+    "lng": 104.7167,
+    "aliases": [
+      "palembang",
+      "kota palembang"
+    ]
+  },
+  {
+    "name": "Kota Prabumulih",
+    "provinsi": "Sumatera Selatan",
+    "type": "kota",
+    "lat": -3.462,
+    "lng": 104.2229,
+    "aliases": [
+      "prabumulih",
+      "kota prabumulih"
+    ]
+  },
+  {
+    "name": "Kota Pagar Alam",
+    "provinsi": "Sumatera Selatan",
+    "type": "kota",
+    "lat": -4.1306,
+    "lng": 103.2682,
+    "aliases": [
+      "pagar alam",
+      "kota pagar alam"
+    ]
+  },
+  {
+    "name": "Kota Lubuk Linggau",
+    "provinsi": "Sumatera Selatan",
+    "type": "kota",
+    "lat": -3.2931,
+    "lng": 102.855,
+    "aliases": [
+      "lubuk linggau",
+      "kota lubuk linggau"
+    ]
+  },
+  {
+    "name": "Kab. Bengkulu Selatan",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -4.35,
+    "lng": 103.0333,
+    "aliases": [
+      "bengkulu selatan",
+      "kabupaten bengkulu selatan",
+      "kab. bengkulu selatan",
+      "kab bengkulu selatan"
+    ]
+  },
+  {
+    "name": "Kab. Rejang Lebong",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.4333,
+    "lng": 102.7167,
+    "aliases": [
+      "rejang lebong",
+      "kabupaten rejang lebong",
+      "kab. rejang lebong",
+      "kab rejang lebong"
+    ]
+  },
+  {
+    "name": "Kab. Bengkulu Utara",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.3333,
+    "lng": 102.05,
+    "aliases": [
+      "bengkulu utara",
+      "kabupaten bengkulu utara",
+      "kab. bengkulu utara",
+      "kab bengkulu utara"
+    ]
+  },
+  {
+    "name": "Kab. Kaur",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -4.7818,
+    "lng": 103.3611,
+    "aliases": [
+      "kaur",
+      "kabupaten kaur",
+      "kab. kaur",
+      "kab kaur"
+    ]
+  },
+  {
+    "name": "Kab. Seluma",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.9664,
+    "lng": 102.4743,
+    "aliases": [
+      "seluma",
+      "kabupaten seluma",
+      "kab. seluma",
+      "kab seluma"
+    ]
+  },
+  {
+    "name": "Kab. Mukomuko",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.0744,
+    "lng": 101.5477,
+    "aliases": [
+      "mukomuko",
+      "kabupaten mukomuko",
+      "kab. mukomuko",
+      "kab mukomuko"
+    ]
+  },
+  {
+    "name": "Kab. Lebong",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.2428,
+    "lng": 102.3349,
+    "aliases": [
+      "lebong",
+      "kabupaten lebong",
+      "kab. lebong",
+      "kab lebong"
+    ]
+  },
+  {
+    "name": "Kab. Kepahiang",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.6019,
+    "lng": 102.5642,
+    "aliases": [
+      "kepahiang",
+      "kabupaten kepahiang",
+      "kab. kepahiang",
+      "kab kepahiang"
+    ]
+  },
+  {
+    "name": "Kab. Bengkulu Tengah",
+    "provinsi": "Bengkulu",
+    "type": "kab",
+    "lat": -3.2068,
+    "lng": 102.1262,
+    "aliases": [
+      "bengkulu tengah",
+      "kabupaten bengkulu tengah",
+      "kab. bengkulu tengah",
+      "kab bengkulu tengah"
+    ]
+  },
+  {
+    "name": "Kota Bengkulu",
+    "provinsi": "Bengkulu",
+    "type": "kota",
+    "lat": -3.8167,
+    "lng": 102.3167,
+    "aliases": [
+      "bengkulu",
+      "kota bengkulu"
+    ]
+  },
+  {
+    "name": "Kab. Lampung Barat",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.149,
+    "lng": 104.1931,
+    "aliases": [
+      "lampung barat",
+      "kabupaten lampung barat",
+      "kab. lampung barat",
+      "kab lampung barat"
+    ]
+  },
+  {
+    "name": "Kab. Tanggamus",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.3851,
+    "lng": 104.6235,
+    "aliases": [
+      "tanggamus",
+      "kabupaten tanggamus",
+      "kab. tanggamus",
+      "kab tanggamus"
+    ]
+  },
+  {
+    "name": "Kab. Lampung Selatan",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.4531,
+    "lng": 104.9877,
+    "aliases": [
+      "lampung selatan",
+      "kabupaten lampung selatan",
+      "kab. lampung selatan",
+      "kab lampung selatan"
+    ]
+  },
+  {
+    "name": "Kab. Lampung Timur",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.1027,
+    "lng": 105.68,
+    "aliases": [
+      "lampung timur",
+      "kabupaten lampung timur",
+      "kab. lampung timur",
+      "kab lampung timur"
+    ]
+  },
+  {
+    "name": "Kab. Lampung Tengah",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -4.8667,
+    "lng": 105.2667,
+    "aliases": [
+      "lampung tengah",
+      "kabupaten lampung tengah",
+      "kab. lampung tengah",
+      "kab lampung tengah"
+    ]
+  },
+  {
+    "name": "Kab. Lampung Utara",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -4.8167,
+    "lng": 104.8,
+    "aliases": [
+      "lampung utara",
+      "kabupaten lampung utara",
+      "kab. lampung utara",
+      "kab lampung utara"
+    ]
+  },
+  {
+    "name": "Kab. Way Kanan",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -4.447,
+    "lng": 104.5275,
+    "aliases": [
+      "way kanan",
+      "kabupaten way kanan",
+      "kab. way kanan",
+      "kab way kanan"
+    ]
+  },
+  {
+    "name": "Kab. Tulangbawang",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -4.206,
+    "lng": 105.58,
+    "aliases": [
+      "tulangbawang",
+      "kabupaten tulangbawang",
+      "kab. tulangbawang",
+      "kab tulangbawang"
+    ]
+  },
+  {
+    "name": "Kab. Pesawaran",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.4298,
+    "lng": 105.179,
+    "aliases": [
+      "pesawaran",
+      "kabupaten pesawaran",
+      "kab. pesawaran",
+      "kab pesawaran"
+    ]
+  },
+  {
+    "name": "Kab. Pringsewu",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.4221,
+    "lng": 104.9345,
+    "aliases": [
+      "pringsewu",
+      "kabupaten pringsewu",
+      "kab. pringsewu",
+      "kab pringsewu"
+    ]
+  },
+  {
+    "name": "Kab. Mesuji",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -4.0439,
+    "lng": 105.4013,
+    "aliases": [
+      "mesuji",
+      "kabupaten mesuji",
+      "kab. mesuji",
+      "kab mesuji"
+    ]
+  },
+  {
+    "name": "Kab. Tulang Bawang Barat",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -4.4398,
+    "lng": 105.0444,
+    "aliases": [
+      "tulang bawang barat",
+      "kabupaten tulang bawang barat",
+      "kab. tulang bawang barat",
+      "kab tulang bawang barat"
+    ]
+  },
+  {
+    "name": "Kab. Pesisir Barat",
+    "provinsi": "Lampung",
+    "type": "kab",
+    "lat": -5.1932,
+    "lng": 103.9398,
+    "aliases": [
+      "pesisir barat",
+      "kabupaten pesisir barat",
+      "kab. pesisir barat",
+      "kab pesisir barat"
+    ]
+  },
+  {
+    "name": "Kota Bandar Lampung",
+    "provinsi": "Lampung",
+    "type": "kota",
+    "lat": -5.4167,
+    "lng": 105.25,
+    "aliases": [
+      "bandar lampung",
+      "kota bandar lampung"
+    ]
+  },
+  {
+    "name": "Kota Metro",
+    "provinsi": "Lampung",
+    "type": "kota",
+    "lat": -5.1186,
+    "lng": 105.2995,
+    "aliases": [
+      "metro",
+      "kota metro"
+    ]
+  },
+  {
+    "name": "Kab. Bangka",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kab",
+    "lat": -1.9167,
+    "lng": 105.9333,
+    "aliases": [
+      "bangka",
+      "kabupaten bangka",
+      "kab. bangka",
+      "kab bangka"
+    ]
+  },
+  {
+    "name": "Kab. Belitung",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kab",
+    "lat": -2.8667,
+    "lng": 107.7,
+    "aliases": [
+      "belitung",
+      "kabupaten belitung",
+      "kab. belitung",
+      "kab belitung"
+    ]
+  },
+  {
+    "name": "Kab. Bangka Barat",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kab",
+    "lat": -1.9584,
+    "lng": 105.5374,
+    "aliases": [
+      "bangka barat",
+      "kabupaten bangka barat",
+      "kab. bangka barat",
+      "kab bangka barat"
+    ]
+  },
+  {
+    "name": "Kab. Bangka Tengah",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kab",
+    "lat": -2.3399,
+    "lng": 106.1142,
+    "aliases": [
+      "bangka tengah",
+      "kabupaten bangka tengah",
+      "kab. bangka tengah",
+      "kab bangka tengah"
+    ]
+  },
+  {
+    "name": "Kab. Bangka Selatan",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kab",
+    "lat": -2.668,
+    "lng": 106.0126,
+    "aliases": [
+      "bangka selatan",
+      "kabupaten bangka selatan",
+      "kab. bangka selatan",
+      "kab bangka selatan"
+    ]
+  },
+  {
+    "name": "Kab. Belitung Timur",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kab",
+    "lat": -2.9627,
+    "lng": 108.1522,
+    "aliases": [
+      "belitung timur",
+      "kabupaten belitung timur",
+      "kab. belitung timur",
+      "kab belitung timur"
+    ]
+  },
+  {
+    "name": "Kota Pangkal Pinang",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "type": "kota",
+    "lat": -2.1333,
+    "lng": 106.1333,
+    "aliases": [
+      "pangkal pinang",
+      "kota pangkal pinang"
+    ]
+  },
+  {
+    "name": "Kab. Karimun",
+    "provinsi": "Kepulauan Riau",
+    "type": "kab",
+    "lat": 0.8076,
+    "lng": 103.4191,
+    "aliases": [
+      "karimun",
+      "kabupaten karimun",
+      "kab. karimun",
+      "kab karimun"
+    ]
+  },
+  {
+    "name": "Kab. Bintan",
+    "provinsi": "Kepulauan Riau",
+    "type": "kab",
+    "lat": 0.95,
+    "lng": 104.6194,
+    "aliases": [
+      "bintan",
+      "kabupaten bintan",
+      "kab. bintan",
+      "kab bintan"
+    ]
+  },
+  {
+    "name": "Kab. Natuna",
+    "provinsi": "Kepulauan Riau",
+    "type": "kab",
+    "lat": 4.7142,
+    "lng": 107.9764,
+    "aliases": [
+      "natuna",
+      "kabupaten natuna",
+      "kab. natuna",
+      "kab natuna"
+    ]
+  },
+  {
+    "name": "Kab. Lingga",
+    "provinsi": "Kepulauan Riau",
+    "type": "kab",
+    "lat": 0.2,
+    "lng": 104.6167,
+    "aliases": [
+      "lingga",
+      "kabupaten lingga",
+      "kab. lingga",
+      "kab lingga"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Anambas",
+    "provinsi": "Kepulauan Riau",
+    "type": "kab",
+    "lat": 3,
+    "lng": 106,
+    "aliases": [
+      "kepulauan anambas",
+      "kabupaten kepulauan anambas",
+      "kab. kepulauan anambas",
+      "kab kepulauan anambas",
+      "kep. anambas"
+    ]
+  },
+  {
+    "name": "Kota Batam",
+    "provinsi": "Kepulauan Riau",
+    "type": "kota",
+    "lat": 1.0521,
+    "lng": 104.0285,
+    "aliases": [
+      "batam",
+      "kota batam"
+    ]
+  },
+  {
+    "name": "Kota Tanjung Pinang",
+    "provinsi": "Kepulauan Riau",
+    "type": "kota",
+    "lat": 0.9168,
+    "lng": 104.4433,
+    "aliases": [
+      "tanjung pinang",
+      "kota tanjung pinang"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Seribu",
+    "provinsi": "DKI Jakarta",
+    "type": "kab",
+    "lat": -5.5985,
+    "lng": 106.5527,
+    "aliases": [
+      "kepulauan seribu",
+      "kabupaten kepulauan seribu",
+      "kab. kepulauan seribu",
+      "kab kepulauan seribu",
+      "kep. seribu"
+    ]
+  },
+  {
+    "name": "Kota Jakarta Selatan",
+    "provinsi": "DKI Jakarta",
+    "type": "kota",
+    "lat": -6.266,
+    "lng": 106.8135,
+    "aliases": [
+      "jakarta selatan",
+      "kota jakarta selatan",
+      "jaksel"
+    ]
+  },
+  {
+    "name": "Kota Jakarta Timur",
+    "provinsi": "DKI Jakarta",
+    "type": "kota",
+    "lat": -6.2521,
+    "lng": 106.884,
+    "aliases": [
+      "jakarta timur",
+      "kota jakarta timur",
+      "jaktim"
+    ]
+  },
+  {
+    "name": "Kota Jakarta Pusat",
+    "provinsi": "DKI Jakarta",
+    "type": "kota",
+    "lat": -6.1777,
+    "lng": 106.8403,
+    "aliases": [
+      "jakarta pusat",
+      "kota jakarta pusat",
+      "jakpus"
+    ]
+  },
+  {
+    "name": "Kota Jakarta Barat",
+    "provinsi": "DKI Jakarta",
+    "type": "kota",
+    "lat": -6.1676,
+    "lng": 106.7673,
+    "aliases": [
+      "jakarta barat",
+      "kota jakarta barat",
+      "jakbar"
+    ]
+  },
+  {
+    "name": "Kota Jakarta Utara",
+    "provinsi": "DKI Jakarta",
+    "type": "kota",
+    "lat": -6.1339,
+    "lng": 106.8823,
+    "aliases": [
+      "jakarta utara",
+      "kota jakarta utara",
+      "jakut"
+    ]
+  },
+  {
+    "name": "Kab. Bogor",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.5833,
+    "lng": 106.7167,
+    "aliases": [
+      "bogor",
+      "kabupaten bogor",
+      "kab. bogor",
+      "kab bogor"
+    ]
+  },
+  {
+    "name": "Kab. Sukabumi",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7.0667,
+    "lng": 106.7,
+    "aliases": [
+      "sukabumi",
+      "kabupaten sukabumi",
+      "kab. sukabumi",
+      "kab sukabumi"
+    ]
+  },
+  {
+    "name": "Kab. Cianjur",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.7725,
+    "lng": 107.0831,
+    "aliases": [
+      "cianjur",
+      "kabupaten cianjur",
+      "kab. cianjur",
+      "kab cianjur"
+    ]
+  },
+  {
+    "name": "Kab. Bandung",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7.1,
+    "lng": 107.6,
+    "aliases": [
+      "bandung",
+      "kabupaten bandung",
+      "kab. bandung",
+      "kab bandung"
+    ]
+  },
+  {
+    "name": "Kab. Garut",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7.3833,
+    "lng": 107.7667,
+    "aliases": [
+      "garut",
+      "kabupaten garut",
+      "kab. garut",
+      "kab garut"
+    ]
+  },
+  {
+    "name": "Kab. Tasikmalaya",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7.5,
+    "lng": 108.1333,
+    "aliases": [
+      "tasikmalaya",
+      "kabupaten tasikmalaya",
+      "kab. tasikmalaya",
+      "kab tasikmalaya"
+    ]
+  },
+  {
+    "name": "Kab. Ciamis",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7.2833,
+    "lng": 108.4167,
+    "aliases": [
+      "ciamis",
+      "kabupaten ciamis",
+      "kab. ciamis",
+      "kab ciamis"
+    ]
+  },
+  {
+    "name": "Kab. Kuningan",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7,
+    "lng": 108.55,
+    "aliases": [
+      "kuningan",
+      "kabupaten kuningan",
+      "kab. kuningan",
+      "kab kuningan"
+    ]
+  },
+  {
+    "name": "Kab. Cirebon",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.8,
+    "lng": 108.5667,
+    "aliases": [
+      "cirebon",
+      "kabupaten cirebon",
+      "kab. cirebon",
+      "kab cirebon"
+    ]
+  },
+  {
+    "name": "Kab. Majalengka",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.8167,
+    "lng": 108.2833,
+    "aliases": [
+      "majalengka",
+      "kabupaten majalengka",
+      "kab. majalengka",
+      "kab majalengka"
+    ]
+  },
+  {
+    "name": "Kab. Sumedang",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.8167,
+    "lng": 107.9833,
+    "aliases": [
+      "sumedang",
+      "kabupaten sumedang",
+      "kab. sumedang",
+      "kab sumedang"
+    ]
+  },
+  {
+    "name": "Kab. Indramayu",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.45,
+    "lng": 108.1667,
+    "aliases": [
+      "indramayu",
+      "kabupaten indramayu",
+      "kab. indramayu",
+      "kab indramayu"
+    ]
+  },
+  {
+    "name": "Kab. Subang",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.5083,
+    "lng": 107.7025,
+    "aliases": [
+      "subang",
+      "kabupaten subang",
+      "kab. subang",
+      "kab subang"
+    ]
+  },
+  {
+    "name": "Kab. Purwakarta",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.5833,
+    "lng": 107.45,
+    "aliases": [
+      "purwakarta",
+      "kabupaten purwakarta",
+      "kab. purwakarta",
+      "kab purwakarta"
+    ]
+  },
+  {
+    "name": "Kab. Karawang",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.2667,
+    "lng": 107.4167,
+    "aliases": [
+      "karawang",
+      "kabupaten karawang",
+      "kab. karawang",
+      "kab karawang"
+    ]
+  },
+  {
+    "name": "Kab. Bekasi",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.2467,
+    "lng": 107.1083,
+    "aliases": [
+      "bekasi",
+      "kabupaten bekasi",
+      "kab. bekasi",
+      "kab bekasi"
+    ]
+  },
+  {
+    "name": "Kab. Bandung Barat",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -6.8333,
+    "lng": 107.4833,
+    "aliases": [
+      "bandung barat",
+      "kabupaten bandung barat",
+      "kab. bandung barat",
+      "kab bandung barat"
+    ]
+  },
+  {
+    "name": "Kab. Pangandaran",
+    "provinsi": "Jawa Barat",
+    "type": "kab",
+    "lat": -7.6673,
+    "lng": 108.6404,
+    "aliases": [
+      "pangandaran",
+      "kabupaten pangandaran",
+      "kab. pangandaran",
+      "kab pangandaran"
+    ]
+  },
+  {
+    "name": "Kota Bogor",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.5917,
+    "lng": 106.8,
+    "aliases": [
+      "bogor",
+      "kota bogor"
+    ]
+  },
+  {
+    "name": "Kota Sukabumi",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.95,
+    "lng": 106.9333,
+    "aliases": [
+      "sukabumi",
+      "kota sukabumi"
+    ]
+  },
+  {
+    "name": "Kota Bandung",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.9175,
+    "lng": 107.6244,
+    "aliases": [
+      "bandung",
+      "kota bandung"
+    ]
+  },
+  {
+    "name": "Kota Cirebon",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.75,
+    "lng": 108.55,
+    "aliases": [
+      "cirebon",
+      "kota cirebon"
+    ]
+  },
+  {
+    "name": "Kota Bekasi",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.2833,
+    "lng": 106.9833,
+    "aliases": [
+      "bekasi",
+      "kota bekasi"
+    ]
+  },
+  {
+    "name": "Kota Depok",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.4,
+    "lng": 106.8167,
+    "aliases": [
+      "depok",
+      "kota depok"
+    ]
+  },
+  {
+    "name": "Kota Cimahi",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -6.8917,
+    "lng": 107.55,
+    "aliases": [
+      "cimahi",
+      "kota cimahi"
+    ]
+  },
+  {
+    "name": "Kota Tasikmalaya",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -7.35,
+    "lng": 108.2167,
+    "aliases": [
+      "tasikmalaya",
+      "kota tasikmalaya"
+    ]
+  },
+  {
+    "name": "Kota Banjar",
+    "provinsi": "Jawa Barat",
+    "type": "kota",
+    "lat": -7.37,
+    "lng": 108.5321,
+    "aliases": [
+      "banjar",
+      "kota banjar"
+    ]
+  },
+  {
+    "name": "Kab. Cilacap",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.5742,
+    "lng": 108.9886,
+    "aliases": [
+      "cilacap",
+      "kabupaten cilacap",
+      "kab. cilacap",
+      "kab cilacap"
+    ]
+  },
+  {
+    "name": "Kab. Banyumas",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.45,
+    "lng": 109.1667,
+    "aliases": [
+      "banyumas",
+      "kabupaten banyumas",
+      "kab. banyumas",
+      "kab banyumas",
+      "purwokerto"
+    ]
+  },
+  {
+    "name": "Kab. Purbalingga",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.2842,
+    "lng": 109.3503,
+    "aliases": [
+      "purbalingga",
+      "kabupaten purbalingga",
+      "kab. purbalingga",
+      "kab purbalingga"
+    ]
+  },
+  {
+    "name": "Kab. Banjarnegara",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.3511,
+    "lng": 109.5875,
+    "aliases": [
+      "banjarnegara",
+      "kabupaten banjarnegara",
+      "kab. banjarnegara",
+      "kab banjarnegara"
+    ]
+  },
+  {
+    "name": "Kab. Kebumen",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.6392,
+    "lng": 109.6606,
+    "aliases": [
+      "kebumen",
+      "kabupaten kebumen",
+      "kab. kebumen",
+      "kab kebumen"
+    ]
+  },
+  {
+    "name": "Kab. Purworejo",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.7,
+    "lng": 109.9667,
+    "aliases": [
+      "purworejo",
+      "kabupaten purworejo",
+      "kab. purworejo",
+      "kab purworejo"
+    ]
+  },
+  {
+    "name": "Kab. Wonosobo",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.3614,
+    "lng": 109.9267,
+    "aliases": [
+      "wonosobo",
+      "kabupaten wonosobo",
+      "kab. wonosobo",
+      "kab wonosobo"
+    ]
+  },
+  {
+    "name": "Kab. Magelang",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.4275,
+    "lng": 110.1619,
+    "aliases": [
+      "magelang",
+      "kabupaten magelang",
+      "kab. magelang",
+      "kab magelang"
+    ]
+  },
+  {
+    "name": "Kab. Boyolali",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.5,
+    "lng": 110.7,
+    "aliases": [
+      "boyolali",
+      "kabupaten boyolali",
+      "kab. boyolali",
+      "kab boyolali"
+    ]
+  },
+  {
+    "name": "Kab. Klaten",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.6833,
+    "lng": 110.6167,
+    "aliases": [
+      "klaten",
+      "kabupaten klaten",
+      "kab. klaten",
+      "kab klaten"
+    ]
+  },
+  {
+    "name": "Kab. Sukoharjo",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.6833,
+    "lng": 110.8333,
+    "aliases": [
+      "sukoharjo",
+      "kabupaten sukoharjo",
+      "kab. sukoharjo",
+      "kab sukoharjo"
+    ]
+  },
+  {
+    "name": "Kab. Wonogiri",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.9167,
+    "lng": 111,
+    "aliases": [
+      "wonogiri",
+      "kabupaten wonogiri",
+      "kab. wonogiri",
+      "kab wonogiri"
+    ]
+  },
+  {
+    "name": "Kab. Karanganyar",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.6281,
+    "lng": 111.0625,
+    "aliases": [
+      "karanganyar",
+      "kabupaten karanganyar",
+      "kab. karanganyar",
+      "kab karanganyar"
+    ]
+  },
+  {
+    "name": "Kab. Sragen",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.4128,
+    "lng": 110.935,
+    "aliases": [
+      "sragen",
+      "kabupaten sragen",
+      "kab. sragen",
+      "kab sragen"
+    ]
+  },
+  {
+    "name": "Kab. Grobogan",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.1167,
+    "lng": 110.9167,
+    "aliases": [
+      "grobogan",
+      "kabupaten grobogan",
+      "kab. grobogan",
+      "kab grobogan"
+    ]
+  },
+  {
+    "name": "Kab. Blora",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.0667,
+    "lng": 111.3833,
+    "aliases": [
+      "blora",
+      "kabupaten blora",
+      "kab. blora",
+      "kab blora"
+    ]
+  },
+  {
+    "name": "Kab. Rembang",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -6.7833,
+    "lng": 111.4667,
+    "aliases": [
+      "rembang",
+      "kabupaten rembang",
+      "kab. rembang",
+      "kab rembang"
+    ]
+  },
+  {
+    "name": "Kab. Pati",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -6.7667,
+    "lng": 111.1,
+    "aliases": [
+      "pati",
+      "kabupaten pati",
+      "kab. pati",
+      "kab pati"
+    ]
+  },
+  {
+    "name": "Kab. Kudus",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -6.8,
+    "lng": 110.8667,
+    "aliases": [
+      "kudus",
+      "kabupaten kudus",
+      "kab. kudus",
+      "kab kudus"
+    ]
+  },
+  {
+    "name": "Kab. Jepara",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -6.5833,
+    "lng": 110.7667,
+    "aliases": [
+      "jepara",
+      "kabupaten jepara",
+      "kab. jepara",
+      "kab jepara"
+    ]
+  },
+  {
+    "name": "Kab. Demak",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -6.8993,
+    "lng": 110.6122,
+    "aliases": [
+      "demak",
+      "kabupaten demak",
+      "kab. demak",
+      "kab demak"
+    ]
+  },
+  {
+    "name": "Kab. Semarang",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.2067,
+    "lng": 110.4414,
+    "aliases": [
+      "semarang",
+      "kabupaten semarang",
+      "kab. semarang",
+      "kab semarang"
+    ]
+  },
+  {
+    "name": "Kab. Temanggung",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.25,
+    "lng": 110.1167,
+    "aliases": [
+      "temanggung",
+      "kabupaten temanggung",
+      "kab. temanggung",
+      "kab temanggung"
+    ]
+  },
+  {
+    "name": "Kab. Kendal",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.0256,
+    "lng": 110.1685,
+    "aliases": [
+      "kendal",
+      "kabupaten kendal",
+      "kab. kendal",
+      "kab kendal"
+    ]
+  },
+  {
+    "name": "Kab. Batang",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.0333,
+    "lng": 109.8833,
+    "aliases": [
+      "batang",
+      "kabupaten batang",
+      "kab. batang",
+      "kab batang"
+    ]
+  },
+  {
+    "name": "Kab. Pekalongan",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.0319,
+    "lng": 109.624,
+    "aliases": [
+      "pekalongan",
+      "kabupaten pekalongan",
+      "kab. pekalongan",
+      "kab pekalongan"
+    ]
+  },
+  {
+    "name": "Kab. Pemalang",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.0333,
+    "lng": 109.4,
+    "aliases": [
+      "pemalang",
+      "kabupaten pemalang",
+      "kab. pemalang",
+      "kab pemalang"
+    ]
+  },
+  {
+    "name": "Kab. Tegal",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.0333,
+    "lng": 109.1667,
+    "aliases": [
+      "tegal",
+      "kabupaten tegal",
+      "kab. tegal",
+      "kab tegal"
+    ]
+  },
+  {
+    "name": "Kab. Brebes",
+    "provinsi": "Jawa Tengah",
+    "type": "kab",
+    "lat": -7.05,
+    "lng": 108.9,
+    "aliases": [
+      "brebes",
+      "kabupaten brebes",
+      "kab. brebes",
+      "kab brebes"
+    ]
+  },
+  {
+    "name": "Kota Magelang",
+    "provinsi": "Jawa Tengah",
+    "type": "kota",
+    "lat": -7.5,
+    "lng": 110.225,
+    "aliases": [
+      "magelang",
+      "kota magelang"
+    ]
+  },
+  {
+    "name": "Kota Surakarta",
+    "provinsi": "Jawa Tengah",
+    "type": "kota",
+    "lat": -7.55,
+    "lng": 110.8167,
+    "aliases": [
+      "surakarta",
+      "kota surakarta",
+      "solo",
+      "kota solo"
+    ]
+  },
+  {
+    "name": "Kota Salatiga",
+    "provinsi": "Jawa Tengah",
+    "type": "kota",
+    "lat": -7.3328,
+    "lng": 110.4833,
+    "aliases": [
+      "salatiga",
+      "kota salatiga"
+    ]
+  },
+  {
+    "name": "Kota Semarang",
+    "provinsi": "Jawa Tengah",
+    "type": "kota",
+    "lat": -7.0333,
+    "lng": 110.3833,
+    "aliases": [
+      "semarang",
+      "kota semarang"
+    ]
+  },
+  {
+    "name": "Kota Pekalongan",
+    "provinsi": "Jawa Tengah",
+    "type": "kota",
+    "lat": -6.9,
+    "lng": 109.6833,
+    "aliases": [
+      "pekalongan",
+      "kota pekalongan"
+    ]
+  },
+  {
+    "name": "Kota Tegal",
+    "provinsi": "Jawa Tengah",
+    "type": "kota",
+    "lat": -6.8686,
+    "lng": 109.1129,
+    "aliases": [
+      "tegal",
+      "kota tegal"
+    ]
+  },
+  {
+    "name": "Kab. Kulon Progo",
+    "provinsi": "DI Yogyakarta",
+    "type": "kab",
+    "lat": -7.645,
+    "lng": 110.0269,
+    "aliases": [
+      "kulon progo",
+      "kabupaten kulon progo",
+      "kab. kulon progo",
+      "kab kulon progo"
+    ]
+  },
+  {
+    "name": "Kab. Bantul",
+    "provinsi": "DI Yogyakarta",
+    "type": "kab",
+    "lat": -7.9,
+    "lng": 110.3667,
+    "aliases": [
+      "bantul",
+      "kabupaten bantul",
+      "kab. bantul",
+      "kab bantul"
+    ]
+  },
+  {
+    "name": "Kab. Gunung Kidul",
+    "provinsi": "DI Yogyakarta",
+    "type": "kab",
+    "lat": -7.9833,
+    "lng": 110.6167,
+    "aliases": [
+      "gunung kidul",
+      "kabupaten gunung kidul",
+      "kab. gunung kidul",
+      "kab gunung kidul"
+    ]
+  },
+  {
+    "name": "Kab. Sleman",
+    "provinsi": "DI Yogyakarta",
+    "type": "kab",
+    "lat": -7.6817,
+    "lng": 110.3233,
+    "aliases": [
+      "sleman",
+      "kabupaten sleman",
+      "kab. sleman",
+      "kab sleman"
+    ]
+  },
+  {
+    "name": "Kota Yogyakarta",
+    "provinsi": "DI Yogyakarta",
+    "type": "kota",
+    "lat": -7.8,
+    "lng": 110.375,
+    "aliases": [
+      "yogyakarta",
+      "kota yogyakarta",
+      "jogja",
+      "jogjakarta"
+    ]
+  },
+  {
+    "name": "Kab. Pacitan",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.1333,
+    "lng": 111.1667,
+    "aliases": [
+      "pacitan",
+      "kabupaten pacitan",
+      "kab. pacitan",
+      "kab pacitan"
+    ]
+  },
+  {
+    "name": "Kab. Ponorogo",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.9333,
+    "lng": 111.5,
+    "aliases": [
+      "ponorogo",
+      "kabupaten ponorogo",
+      "kab. ponorogo",
+      "kab ponorogo"
+    ]
+  },
+  {
+    "name": "Kab. Trenggalek",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.1667,
+    "lng": 111.6167,
+    "aliases": [
+      "trenggalek",
+      "kabupaten trenggalek",
+      "kab. trenggalek",
+      "kab trenggalek"
+    ]
+  },
+  {
+    "name": "Kab. Tulungagung",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.1167,
+    "lng": 111.9167,
+    "aliases": [
+      "tulungagung",
+      "kabupaten tulungagung",
+      "kab. tulungagung",
+      "kab tulungagung"
+    ]
+  },
+  {
+    "name": "Kab. Blitar",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.1333,
+    "lng": 112.25,
+    "aliases": [
+      "blitar",
+      "kabupaten blitar",
+      "kab. blitar",
+      "kab blitar"
+    ]
+  },
+  {
+    "name": "Kab. Kediri",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.8333,
+    "lng": 112.1667,
+    "aliases": [
+      "kediri",
+      "kabupaten kediri",
+      "kab. kediri",
+      "kab kediri"
+    ]
+  },
+  {
+    "name": "Kab. Malang",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.1667,
+    "lng": 112.6667,
+    "aliases": [
+      "malang",
+      "kabupaten malang",
+      "kab. malang",
+      "kab malang"
+    ]
+  },
+  {
+    "name": "Kab. Lumajang",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.1167,
+    "lng": 113.15,
+    "aliases": [
+      "lumajang",
+      "kabupaten lumajang",
+      "kab. lumajang",
+      "kab lumajang"
+    ]
+  },
+  {
+    "name": "Kab. Jember",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.25,
+    "lng": 113.65,
+    "aliases": [
+      "jember",
+      "kabupaten jember",
+      "kab. jember",
+      "kab jember"
+    ]
+  },
+  {
+    "name": "Kab. Banyuwangi",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -8.3333,
+    "lng": 114.2,
+    "aliases": [
+      "banyuwangi",
+      "kabupaten banyuwangi",
+      "kab. banyuwangi",
+      "kab banyuwangi"
+    ]
+  },
+  {
+    "name": "Kab. Bondowoso",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.9404,
+    "lng": 113.9834,
+    "aliases": [
+      "bondowoso",
+      "kabupaten bondowoso",
+      "kab. bondowoso",
+      "kab bondowoso"
+    ]
+  },
+  {
+    "name": "Kab. Situbondo",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.7167,
+    "lng": 114.05,
+    "aliases": [
+      "situbondo",
+      "kabupaten situbondo",
+      "kab. situbondo",
+      "kab situbondo"
+    ]
+  },
+  {
+    "name": "Kab. Probolinggo",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.8667,
+    "lng": 113.3167,
+    "aliases": [
+      "probolinggo",
+      "kabupaten probolinggo",
+      "kab. probolinggo",
+      "kab probolinggo"
+    ]
+  },
+  {
+    "name": "Kab. Pasuruan",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.7333,
+    "lng": 112.8333,
+    "aliases": [
+      "pasuruan",
+      "kabupaten pasuruan",
+      "kab. pasuruan",
+      "kab pasuruan"
+    ]
+  },
+  {
+    "name": "Kab. Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.45,
+    "lng": 112.7,
+    "aliases": [
+      "sidoarjo",
+      "kabupaten sidoarjo",
+      "kab. sidoarjo",
+      "kab sidoarjo"
+    ]
+  },
+  {
+    "name": "Kab. Mojokerto",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.55,
+    "lng": 112.5,
+    "aliases": [
+      "mojokerto",
+      "kabupaten mojokerto",
+      "kab. mojokerto",
+      "kab mojokerto"
+    ]
+  },
+  {
+    "name": "Kab. Jombang",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.55,
+    "lng": 112.25,
+    "aliases": [
+      "jombang",
+      "kabupaten jombang",
+      "kab. jombang",
+      "kab jombang"
+    ]
+  },
+  {
+    "name": "Kab. Nganjuk",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.6,
+    "lng": 111.9333,
+    "aliases": [
+      "nganjuk",
+      "kabupaten nganjuk",
+      "kab. nganjuk",
+      "kab nganjuk"
+    ]
+  },
+  {
+    "name": "Kab. Madiun",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.6167,
+    "lng": 111.65,
+    "aliases": [
+      "madiun",
+      "kabupaten madiun",
+      "kab. madiun",
+      "kab madiun"
+    ]
+  },
+  {
+    "name": "Kab. Magetan",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.6447,
+    "lng": 111.3592,
+    "aliases": [
+      "magetan",
+      "kabupaten magetan",
+      "kab. magetan",
+      "kab magetan"
+    ]
+  },
+  {
+    "name": "Kab. Ngawi",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.4744,
+    "lng": 111.3344,
+    "aliases": [
+      "ngawi",
+      "kabupaten ngawi",
+      "kab. ngawi",
+      "kab ngawi"
+    ]
+  },
+  {
+    "name": "Kab. Bojonegoro",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.25,
+    "lng": 111.8,
+    "aliases": [
+      "bojonegoro",
+      "kabupaten bojonegoro",
+      "kab. bojonegoro",
+      "kab bojonegoro"
+    ]
+  },
+  {
+    "name": "Kab. Tuban",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -6.9667,
+    "lng": 111.9,
+    "aliases": [
+      "tuban",
+      "kabupaten tuban",
+      "kab. tuban",
+      "kab tuban"
+    ]
+  },
+  {
+    "name": "Kab. Lamongan",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.1333,
+    "lng": 112.3167,
+    "aliases": [
+      "lamongan",
+      "kabupaten lamongan",
+      "kab. lamongan",
+      "kab lamongan"
+    ]
+  },
+  {
+    "name": "Kab. Gresik",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.1933,
+    "lng": 112.553,
+    "aliases": [
+      "gresik",
+      "kabupaten gresik",
+      "kab. gresik",
+      "kab gresik"
+    ]
+  },
+  {
+    "name": "Kab. Bangkalan",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.05,
+    "lng": 112.9333,
+    "aliases": [
+      "bangkalan",
+      "kabupaten bangkalan",
+      "kab. bangkalan",
+      "kab bangkalan"
+    ]
+  },
+  {
+    "name": "Kab. Sampang",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.05,
+    "lng": 113.25,
+    "aliases": [
+      "sampang",
+      "kabupaten sampang",
+      "kab. sampang",
+      "kab sampang"
+    ]
+  },
+  {
+    "name": "Kab. Pamekasan",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.0667,
+    "lng": 113.5,
+    "aliases": [
+      "pamekasan",
+      "kabupaten pamekasan",
+      "kab. pamekasan",
+      "kab pamekasan"
+    ]
+  },
+  {
+    "name": "Kab. Sumenep",
+    "provinsi": "Jawa Timur",
+    "type": "kab",
+    "lat": -7.1167,
+    "lng": 114.3333,
+    "aliases": [
+      "sumenep",
+      "kabupaten sumenep",
+      "kab. sumenep",
+      "kab sumenep"
+    ]
+  },
+  {
+    "name": "Kota Kediri",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.8333,
+    "lng": 112.0167,
+    "aliases": [
+      "kediri",
+      "kota kediri"
+    ]
+  },
+  {
+    "name": "Kota Blitar",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -8.1,
+    "lng": 112.1667,
+    "aliases": [
+      "blitar",
+      "kota blitar"
+    ]
+  },
+  {
+    "name": "Kota Malang",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.975,
+    "lng": 112.6333,
+    "aliases": [
+      "malang",
+      "kota malang"
+    ]
+  },
+  {
+    "name": "Kota Probolinggo",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.7833,
+    "lng": 113.2167,
+    "aliases": [
+      "probolinggo",
+      "kota probolinggo"
+    ]
+  },
+  {
+    "name": "Kota Pasuruan",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.65,
+    "lng": 112.9,
+    "aliases": [
+      "pasuruan",
+      "kota pasuruan"
+    ]
+  },
+  {
+    "name": "Kota Mojokerto",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.4667,
+    "lng": 112.4333,
+    "aliases": [
+      "mojokerto",
+      "kota mojokerto"
+    ]
+  },
+  {
+    "name": "Kota Madiun",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.6333,
+    "lng": 111.5333,
+    "aliases": [
+      "madiun",
+      "kota madiun"
+    ]
+  },
+  {
+    "name": "Kota Surabaya",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.2667,
+    "lng": 112.7167,
+    "aliases": [
+      "surabaya",
+      "kota surabaya"
+    ]
+  },
+  {
+    "name": "Kota Batu",
+    "provinsi": "Jawa Timur",
+    "type": "kota",
+    "lat": -7.8327,
+    "lng": 112.5375,
+    "aliases": [
+      "batu",
+      "kota batu"
+    ]
+  },
+  {
+    "name": "Kab. Pandeglang",
+    "provinsi": "Banten",
+    "type": "kab",
+    "lat": -6.6333,
+    "lng": 105.75,
+    "aliases": [
+      "pandeglang",
+      "kabupaten pandeglang",
+      "kab. pandeglang",
+      "kab pandeglang"
+    ]
+  },
+  {
+    "name": "Kab. Lebak",
+    "provinsi": "Banten",
+    "type": "kab",
+    "lat": -6.65,
+    "lng": 106.2167,
+    "aliases": [
+      "lebak",
+      "kabupaten lebak",
+      "kab. lebak",
+      "kab lebak"
+    ]
+  },
+  {
+    "name": "Kab. Tangerang",
+    "provinsi": "Banten",
+    "type": "kab",
+    "lat": -6.2,
+    "lng": 106.4667,
+    "aliases": [
+      "tangerang",
+      "kabupaten tangerang",
+      "kab. tangerang",
+      "kab tangerang"
+    ]
+  },
+  {
+    "name": "Kab. Serang",
+    "provinsi": "Banten",
+    "type": "kab",
+    "lat": -6.15,
+    "lng": 106,
+    "aliases": [
+      "serang",
+      "kabupaten serang",
+      "kab. serang",
+      "kab serang"
+    ]
+  },
+  {
+    "name": "Kota Tangerang",
+    "provinsi": "Banten",
+    "type": "kota",
+    "lat": -6.1794,
+    "lng": 106.6299,
+    "aliases": [
+      "tangerang",
+      "kota tangerang"
+    ]
+  },
+  {
+    "name": "Kota Cilegon",
+    "provinsi": "Banten",
+    "type": "kota",
+    "lat": -6.0167,
+    "lng": 106.0167,
+    "aliases": [
+      "cilegon",
+      "kota cilegon"
+    ]
+  },
+  {
+    "name": "Kota Serang",
+    "provinsi": "Banten",
+    "type": "kota",
+    "lat": -6.1256,
+    "lng": 106.15,
+    "aliases": [
+      "serang",
+      "kota serang"
+    ]
+  },
+  {
+    "name": "Kota Tangerang Selatan",
+    "provinsi": "Banten",
+    "type": "kota",
+    "lat": -6.2937,
+    "lng": 106.7124,
+    "aliases": [
+      "tangerang selatan",
+      "kota tangerang selatan",
+      "tangsel"
+    ]
+  },
+  {
+    "name": "Kab. Jembrana",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.3,
+    "lng": 114.6667,
+    "aliases": [
+      "jembrana",
+      "kabupaten jembrana",
+      "kab. jembrana",
+      "kab jembrana"
+    ]
+  },
+  {
+    "name": "Kab. Tabanan",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.4333,
+    "lng": 115.0667,
+    "aliases": [
+      "tabanan",
+      "kabupaten tabanan",
+      "kab. tabanan",
+      "kab tabanan"
+    ]
+  },
+  {
+    "name": "Kab. Badung",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.5167,
+    "lng": 115.2,
+    "aliases": [
+      "badung",
+      "kabupaten badung",
+      "kab. badung",
+      "kab badung"
+    ]
+  },
+  {
+    "name": "Kab. Gianyar",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.4667,
+    "lng": 115.2833,
+    "aliases": [
+      "gianyar",
+      "kabupaten gianyar",
+      "kab. gianyar",
+      "kab gianyar"
+    ]
+  },
+  {
+    "name": "Kab. Klungkung",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.55,
+    "lng": 115.4,
+    "aliases": [
+      "klungkung",
+      "kabupaten klungkung",
+      "kab. klungkung",
+      "kab klungkung"
+    ]
+  },
+  {
+    "name": "Kab. Bangli",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.2833,
+    "lng": 115.35,
+    "aliases": [
+      "bangli",
+      "kabupaten bangli",
+      "kab. bangli",
+      "kab bangli"
+    ]
+  },
+  {
+    "name": "Kab. Karang Asem",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.3891,
+    "lng": 115.5393,
+    "aliases": [
+      "karang asem",
+      "kabupaten karang asem",
+      "kab. karang asem",
+      "kab karang asem"
+    ]
+  },
+  {
+    "name": "Kab. Buleleng",
+    "provinsi": "Bali",
+    "type": "kab",
+    "lat": -8.25,
+    "lng": 114.9667,
+    "aliases": [
+      "buleleng",
+      "kabupaten buleleng",
+      "kab. buleleng",
+      "kab buleleng"
+    ]
+  },
+  {
+    "name": "Kota Denpasar",
+    "provinsi": "Bali",
+    "type": "kota",
+    "lat": -8.6667,
+    "lng": 115.2166,
+    "aliases": [
+      "denpasar",
+      "kota denpasar"
+    ]
+  },
+  {
+    "name": "Kab. Lombok Barat",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.6958,
+    "lng": 116.1167,
+    "aliases": [
+      "lombok barat",
+      "kabupaten lombok barat",
+      "kab. lombok barat",
+      "kab lombok barat"
+    ]
+  },
+  {
+    "name": "Kab. Lombok Tengah",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.7,
+    "lng": 116.3,
+    "aliases": [
+      "lombok tengah",
+      "kabupaten lombok tengah",
+      "kab. lombok tengah",
+      "kab lombok tengah"
+    ]
+  },
+  {
+    "name": "Kab. Lombok Timur",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.5333,
+    "lng": 116.5333,
+    "aliases": [
+      "lombok timur",
+      "kabupaten lombok timur",
+      "kab. lombok timur",
+      "kab lombok timur"
+    ]
+  },
+  {
+    "name": "Kab. Sumbawa",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.7439,
+    "lng": 117.3324,
+    "aliases": [
+      "sumbawa",
+      "kabupaten sumbawa",
+      "kab. sumbawa",
+      "kab sumbawa"
+    ]
+  },
+  {
+    "name": "Kab. Dompu",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.5094,
+    "lng": 118.4816,
+    "aliases": [
+      "dompu",
+      "kabupaten dompu",
+      "kab. dompu",
+      "kab dompu"
+    ]
+  },
+  {
+    "name": "Kab. Bima",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.6,
+    "lng": 118.6167,
+    "aliases": [
+      "bima",
+      "kabupaten bima",
+      "kab. bima",
+      "kab bima"
+    ]
+  },
+  {
+    "name": "Kab. Sumbawa Barat",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.7516,
+    "lng": 116.9213,
+    "aliases": [
+      "sumbawa barat",
+      "kabupaten sumbawa barat",
+      "kab. sumbawa barat",
+      "kab sumbawa barat"
+    ]
+  },
+  {
+    "name": "Kab. Lombok Utara",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kab",
+    "lat": -8.3521,
+    "lng": 116.4015,
+    "aliases": [
+      "lombok utara",
+      "kabupaten lombok utara",
+      "kab. lombok utara",
+      "kab lombok utara"
+    ]
+  },
+  {
+    "name": "Kota Mataram",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kota",
+    "lat": -8.5833,
+    "lng": 116.1167,
+    "aliases": [
+      "mataram",
+      "kota mataram"
+    ]
+  },
+  {
+    "name": "Kota Bima",
+    "provinsi": "Nusa Tenggara Barat",
+    "type": "kota",
+    "lat": -8.4673,
+    "lng": 118.7526,
+    "aliases": [
+      "bima",
+      "kota bima"
+    ]
+  },
+  {
+    "name": "Kab. Sumba Barat",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.5667,
+    "lng": 119.45,
+    "aliases": [
+      "sumba barat",
+      "kabupaten sumba barat",
+      "kab. sumba barat",
+      "kab sumba barat"
+    ]
+  },
+  {
+    "name": "Kab. Sumba Timur",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.8833,
+    "lng": 120.25,
+    "aliases": [
+      "sumba timur",
+      "kabupaten sumba timur",
+      "kab. sumba timur",
+      "kab sumba timur"
+    ]
+  },
+  {
+    "name": "Kab. Kupang",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.9167,
+    "lng": 123.8333,
+    "aliases": [
+      "kupang",
+      "kabupaten kupang",
+      "kab. kupang",
+      "kab kupang"
+    ]
+  },
+  {
+    "name": "Kab. Timor Tengah Selatan",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.8333,
+    "lng": 124.4,
+    "aliases": [
+      "timor tengah selatan",
+      "kabupaten timor tengah selatan",
+      "kab. timor tengah selatan",
+      "kab timor tengah selatan"
+    ]
+  },
+  {
+    "name": "Kab. Timor Tengah Utara",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.3314,
+    "lng": 124.519,
+    "aliases": [
+      "timor tengah utara",
+      "kabupaten timor tengah utara",
+      "kab. timor tengah utara",
+      "kab timor tengah utara"
+    ]
+  },
+  {
+    "name": "Kab. Belu",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.4126,
+    "lng": 124.9507,
+    "aliases": [
+      "belu",
+      "kabupaten belu",
+      "kab. belu",
+      "kab belu"
+    ]
+  },
+  {
+    "name": "Kab. Alor",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.3,
+    "lng": 124.5667,
+    "aliases": [
+      "alor",
+      "kabupaten alor",
+      "kab. alor",
+      "kab alor"
+    ]
+  },
+  {
+    "name": "Kab. Lembata",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.414,
+    "lng": 123.5523,
+    "aliases": [
+      "lembata",
+      "kabupaten lembata",
+      "kab. lembata",
+      "kab lembata"
+    ]
+  },
+  {
+    "name": "Kab. Flores Timur",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.2422,
+    "lng": 122.9682,
+    "aliases": [
+      "flores timur",
+      "kabupaten flores timur",
+      "kab. flores timur",
+      "kab flores timur"
+    ]
+  },
+  {
+    "name": "Kab. Sikka",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.6667,
+    "lng": 122.3667,
+    "aliases": [
+      "sikka",
+      "kabupaten sikka",
+      "kab. sikka",
+      "kab sikka"
+    ]
+  },
+  {
+    "name": "Kab. Ende",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.8406,
+    "lng": 121.6639,
+    "aliases": [
+      "ende",
+      "kabupaten ende",
+      "kab. ende",
+      "kab ende"
+    ]
+  },
+  {
+    "name": "Kab. Ngada",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.6667,
+    "lng": 121,
+    "aliases": [
+      "ngada",
+      "kabupaten ngada",
+      "kab. ngada",
+      "kab ngada"
+    ]
+  },
+  {
+    "name": "Kab. Manggarai",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.5667,
+    "lng": 120.4167,
+    "aliases": [
+      "manggarai",
+      "kabupaten manggarai",
+      "kab. manggarai",
+      "kab manggarai"
+    ]
+  },
+  {
+    "name": "Kab. Rote Ndao",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -10.7362,
+    "lng": 123.1205,
+    "aliases": [
+      "rote ndao",
+      "kabupaten rote ndao",
+      "kab. rote ndao",
+      "kab rote ndao"
+    ]
+  },
+  {
+    "name": "Kab. Manggarai Barat",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.6448,
+    "lng": 119.8828,
+    "aliases": [
+      "manggarai barat",
+      "kabupaten manggarai barat",
+      "kab. manggarai barat",
+      "kab manggarai barat"
+    ]
+  },
+  {
+    "name": "Kab. Sumba Tengah",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.6294,
+    "lng": 119.6191,
+    "aliases": [
+      "sumba tengah",
+      "kabupaten sumba tengah",
+      "kab. sumba tengah",
+      "kab sumba tengah"
+    ]
+  },
+  {
+    "name": "Kab. Sumba Barat Daya",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.5622,
+    "lng": 119.0891,
+    "aliases": [
+      "sumba barat daya",
+      "kabupaten sumba barat daya",
+      "kab. sumba barat daya",
+      "kab sumba barat daya"
+    ]
+  },
+  {
+    "name": "Kab. Nagekeo",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.8721,
+    "lng": 121.2096,
+    "aliases": [
+      "nagekeo",
+      "kabupaten nagekeo",
+      "kab. nagekeo",
+      "kab nagekeo"
+    ]
+  },
+  {
+    "name": "Kab. Manggarai Timur",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -8.5553,
+    "lng": 120.5976,
+    "aliases": [
+      "manggarai timur",
+      "kabupaten manggarai timur",
+      "kab. manggarai timur",
+      "kab manggarai timur"
+    ]
+  },
+  {
+    "name": "Kab. Sabu Raijua",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -10.5629,
+    "lng": 121.7889,
+    "aliases": [
+      "sabu raijua",
+      "kabupaten sabu raijua",
+      "kab. sabu raijua",
+      "kab sabu raijua"
+    ]
+  },
+  {
+    "name": "Kab. Malaka",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kab",
+    "lat": -9.5632,
+    "lng": 124.8948,
+    "aliases": [
+      "malaka",
+      "kabupaten malaka",
+      "kab. malaka",
+      "kab malaka"
+    ]
+  },
+  {
+    "name": "Kota Kupang",
+    "provinsi": "Nusa Tenggara Timur",
+    "type": "kota",
+    "lat": -10.2167,
+    "lng": 123.6,
+    "aliases": [
+      "kupang",
+      "kota kupang"
+    ]
+  },
+  {
+    "name": "Kab. Sambas",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 1.4167,
+    "lng": 109.3333,
+    "aliases": [
+      "sambas",
+      "kabupaten sambas",
+      "kab. sambas",
+      "kab sambas"
+    ]
+  },
+  {
+    "name": "Kab. Bengkayang",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 1.0691,
+    "lng": 109.6639,
+    "aliases": [
+      "bengkayang",
+      "kabupaten bengkayang",
+      "kab. bengkayang",
+      "kab bengkayang"
+    ]
+  },
+  {
+    "name": "Kab. Landak",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 0.4237,
+    "lng": 109.7592,
+    "aliases": [
+      "landak",
+      "kabupaten landak",
+      "kab. landak",
+      "kab landak"
+    ]
+  },
+  {
+    "name": "Kab. Mempawah",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 0.25,
+    "lng": 109.1667,
+    "aliases": [
+      "mempawah",
+      "kabupaten mempawah",
+      "kab. mempawah",
+      "kab mempawah"
+    ]
+  },
+  {
+    "name": "Kab. Sanggau",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 0.2547,
+    "lng": 110.45,
+    "aliases": [
+      "sanggau",
+      "kabupaten sanggau",
+      "kab. sanggau",
+      "kab sanggau"
+    ]
+  },
+  {
+    "name": "Kab. Ketapang",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": -1.5833,
+    "lng": 110.5,
+    "aliases": [
+      "ketapang",
+      "kabupaten ketapang",
+      "kab. ketapang",
+      "kab ketapang"
+    ]
+  },
+  {
+    "name": "Kab. Sintang",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": -0.0833,
+    "lng": 112.0833,
+    "aliases": [
+      "sintang",
+      "kabupaten sintang",
+      "kab. sintang",
+      "kab sintang"
+    ]
+  },
+  {
+    "name": "Kab. Kapuas Hulu",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 0.8167,
+    "lng": 112.7667,
+    "aliases": [
+      "kapuas hulu",
+      "kabupaten kapuas hulu",
+      "kab. kapuas hulu",
+      "kab kapuas hulu"
+    ]
+  },
+  {
+    "name": "Kab. Sekadau",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 0.0348,
+    "lng": 110.9507,
+    "aliases": [
+      "sekadau",
+      "kabupaten sekadau",
+      "kab. sekadau",
+      "kab sekadau"
+    ]
+  },
+  {
+    "name": "Kab. Melawi",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": -0.3362,
+    "lng": 111.698,
+    "aliases": [
+      "melawi",
+      "kabupaten melawi",
+      "kab. melawi",
+      "kab melawi"
+    ]
+  },
+  {
+    "name": "Kab. Kayong Utara",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": -1.4371,
+    "lng": 110.7978,
+    "aliases": [
+      "kayong utara",
+      "kabupaten kayong utara",
+      "kab. kayong utara",
+      "kab kayong utara"
+    ]
+  },
+  {
+    "name": "Kab. Kubu Raya",
+    "provinsi": "Kalimantan Barat",
+    "type": "kab",
+    "lat": 0.0164,
+    "lng": 109.3373,
+    "aliases": [
+      "kubu raya",
+      "kabupaten kubu raya",
+      "kab. kubu raya",
+      "kab kubu raya"
+    ]
+  },
+  {
+    "name": "Kota Pontianak",
+    "provinsi": "Kalimantan Barat",
+    "type": "kota",
+    "lat": -0.0833,
+    "lng": 109.3667,
+    "aliases": [
+      "pontianak",
+      "kota pontianak"
+    ]
+  },
+  {
+    "name": "Kota Singkawang",
+    "provinsi": "Kalimantan Barat",
+    "type": "kota",
+    "lat": 0.9073,
+    "lng": 109.001,
+    "aliases": [
+      "singkawang",
+      "kota singkawang"
+    ]
+  },
+  {
+    "name": "Kab. Kotawaringin Barat",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -2.4,
+    "lng": 111.7333,
+    "aliases": [
+      "kotawaringin barat",
+      "kabupaten kotawaringin barat",
+      "kab. kotawaringin barat",
+      "kab kotawaringin barat"
+    ]
+  },
+  {
+    "name": "Kab. Kotawaringin Timur",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -2.0833,
+    "lng": 112.75,
+    "aliases": [
+      "kotawaringin timur",
+      "kabupaten kotawaringin timur",
+      "kab. kotawaringin timur",
+      "kab kotawaringin timur"
+    ]
+  },
+  {
+    "name": "Kab. Kapuas",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -2.0167,
+    "lng": 114.3833,
+    "aliases": [
+      "kapuas",
+      "kabupaten kapuas",
+      "kab. kapuas",
+      "kab kapuas"
+    ]
+  },
+  {
+    "name": "Kab. Barito Selatan",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -1.8667,
+    "lng": 114.7333,
+    "aliases": [
+      "barito selatan",
+      "kabupaten barito selatan",
+      "kab. barito selatan",
+      "kab barito selatan"
+    ]
+  },
+  {
+    "name": "Kab. Barito Utara",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -0.9833,
+    "lng": 115.1,
+    "aliases": [
+      "barito utara",
+      "kabupaten barito utara",
+      "kab. barito utara",
+      "kab barito utara"
+    ]
+  },
+  {
+    "name": "Kab. Sukamara",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -2.6267,
+    "lng": 111.2368,
+    "aliases": [
+      "sukamara",
+      "kabupaten sukamara",
+      "kab. sukamara",
+      "kab sukamara"
+    ]
+  },
+  {
+    "name": "Kab. Lamandau",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -1.8383,
+    "lng": 111.2869,
+    "aliases": [
+      "lamandau",
+      "kabupaten lamandau",
+      "kab. lamandau",
+      "kab lamandau"
+    ]
+  },
+  {
+    "name": "Kab. Seruyan",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -2.3333,
+    "lng": 112.25,
+    "aliases": [
+      "seruyan",
+      "kabupaten seruyan",
+      "kab. seruyan",
+      "kab seruyan"
+    ]
+  },
+  {
+    "name": "Kab. Katingan",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -2.0667,
+    "lng": 113.4,
+    "aliases": [
+      "katingan",
+      "kabupaten katingan",
+      "kab. katingan",
+      "kab katingan"
+    ]
+  },
+  {
+    "name": "Kab. Pulang Pisau",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -3.1186,
+    "lng": 113.8623,
+    "aliases": [
+      "pulang pisau",
+      "kabupaten pulang pisau",
+      "kab. pulang pisau",
+      "kab pulang pisau"
+    ]
+  },
+  {
+    "name": "Kab. Gunung Mas",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -0.95,
+    "lng": 113.5,
+    "aliases": [
+      "gunung mas",
+      "kabupaten gunung mas",
+      "kab. gunung mas",
+      "kab gunung mas"
+    ]
+  },
+  {
+    "name": "Kab. Barito Timur",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -1.9333,
+    "lng": 115.1,
+    "aliases": [
+      "barito timur",
+      "kabupaten barito timur",
+      "kab. barito timur",
+      "kab barito timur"
+    ]
+  },
+  {
+    "name": "Kab. Murung Raya",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kab",
+    "lat": -0.0167,
+    "lng": 114.2667,
+    "aliases": [
+      "murung raya",
+      "kabupaten murung raya",
+      "kab. murung raya",
+      "kab murung raya"
+    ]
+  },
+  {
+    "name": "Kota Palangka Raya",
+    "provinsi": "Kalimantan Tengah",
+    "type": "kota",
+    "lat": -1.7698,
+    "lng": 113.7313,
+    "aliases": [
+      "palangka raya",
+      "kota palangka raya"
+    ]
+  },
+  {
+    "name": "Kab. Tanah Laut",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -3.8833,
+    "lng": 114.8667,
+    "aliases": [
+      "tanah laut",
+      "kabupaten tanah laut",
+      "kab. tanah laut",
+      "kab tanah laut"
+    ]
+  },
+  {
+    "name": "Kab. Kota Baru",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -3,
+    "lng": 116,
+    "aliases": [
+      "kota baru",
+      "kabupaten kota baru",
+      "kab. kota baru",
+      "kab kota baru"
+    ]
+  },
+  {
+    "name": "Kab. Banjar",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -3.3167,
+    "lng": 115.0833,
+    "aliases": [
+      "banjar",
+      "kabupaten banjar",
+      "kab. banjar",
+      "kab banjar"
+    ]
+  },
+  {
+    "name": "Kab. Barito Kuala",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -3.0833,
+    "lng": 114.6167,
+    "aliases": [
+      "barito kuala",
+      "kabupaten barito kuala",
+      "kab. barito kuala",
+      "kab barito kuala"
+    ]
+  },
+  {
+    "name": "Kab. Tapin",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -2.9167,
+    "lng": 115.0333,
+    "aliases": [
+      "tapin",
+      "kabupaten tapin",
+      "kab. tapin",
+      "kab tapin"
+    ]
+  },
+  {
+    "name": "Kab. Hulu Sungai Selatan",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -2.75,
+    "lng": 115.2,
+    "aliases": [
+      "hulu sungai selatan",
+      "kabupaten hulu sungai selatan",
+      "kab. hulu sungai selatan",
+      "kab hulu sungai selatan"
+    ]
+  },
+  {
+    "name": "Kab. Hulu Sungai Tengah",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -2.6167,
+    "lng": 115.4167,
+    "aliases": [
+      "hulu sungai tengah",
+      "kabupaten hulu sungai tengah",
+      "kab. hulu sungai tengah",
+      "kab hulu sungai tengah"
+    ]
+  },
+  {
+    "name": "Kab. Hulu Sungai Utara",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -2.45,
+    "lng": 115.1333,
+    "aliases": [
+      "hulu sungai utara",
+      "kabupaten hulu sungai utara",
+      "kab. hulu sungai utara",
+      "kab hulu sungai utara"
+    ]
+  },
+  {
+    "name": "Kab. Tabalong",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -1.8833,
+    "lng": 115.5,
+    "aliases": [
+      "tabalong",
+      "kabupaten tabalong",
+      "kab. tabalong",
+      "kab tabalong"
+    ]
+  },
+  {
+    "name": "Kab. Tanah Bumbu",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -3.4541,
+    "lng": 115.7037,
+    "aliases": [
+      "tanah bumbu",
+      "kabupaten tanah bumbu",
+      "kab. tanah bumbu",
+      "kab tanah bumbu"
+    ]
+  },
+  {
+    "name": "Kab. Balangan",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kab",
+    "lat": -2.3231,
+    "lng": 115.6292,
+    "aliases": [
+      "balangan",
+      "kabupaten balangan",
+      "kab. balangan",
+      "kab balangan"
+    ]
+  },
+  {
+    "name": "Kota Banjarmasin",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kota",
+    "lat": -3.3244,
+    "lng": 114.591,
+    "aliases": [
+      "banjarmasin",
+      "kota banjarmasin"
+    ]
+  },
+  {
+    "name": "Kota Banjar Baru",
+    "provinsi": "Kalimantan Selatan",
+    "type": "kota",
+    "lat": -3.4167,
+    "lng": 114.8333,
+    "aliases": [
+      "banjar baru",
+      "kota banjar baru"
+    ]
+  },
+  {
+    "name": "Kab. Paser",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": -1.4352,
+    "lng": 116.2353,
+    "aliases": [
+      "paser",
+      "kabupaten paser",
+      "kab. paser",
+      "kab paser"
+    ]
+  },
+  {
+    "name": "Kab. Kutai Barat",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": -0.5942,
+    "lng": 115.5157,
+    "aliases": [
+      "kutai barat",
+      "kabupaten kutai barat",
+      "kab. kutai barat",
+      "kab kutai barat"
+    ]
+  },
+  {
+    "name": "Kab. Kutai Kartanegara",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": -0.4402,
+    "lng": 116.9814,
+    "aliases": [
+      "kutai kartanegara",
+      "kabupaten kutai kartanegara",
+      "kab. kutai kartanegara",
+      "kab kutai kartanegara"
+    ]
+  },
+  {
+    "name": "Kab. Kutai Timur",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": 1.0377,
+    "lng": 117.8311,
+    "aliases": [
+      "kutai timur",
+      "kabupaten kutai timur",
+      "kab. kutai timur",
+      "kab kutai timur"
+    ]
+  },
+  {
+    "name": "Kab. Berau",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": 2,
+    "lng": 117.3,
+    "aliases": [
+      "berau",
+      "kabupaten berau",
+      "kab. berau",
+      "kab berau"
+    ]
+  },
+  {
+    "name": "Kab. Penajam Paser Utara",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": -1.25,
+    "lng": 116.8333,
+    "aliases": [
+      "penajam paser utara",
+      "kabupaten penajam paser utara",
+      "kab. penajam paser utara",
+      "kab penajam paser utara",
+      "ikn",
+      "ikn nusantara",
+      "ibu kota nusantara"
+    ]
+  },
+  {
+    "name": "Kab. Mahakam Hulu",
+    "provinsi": "Kalimantan Timur",
+    "type": "kab",
+    "lat": 0.3782,
+    "lng": 115.3805,
+    "aliases": [
+      "mahakam hulu",
+      "kabupaten mahakam hulu",
+      "kab. mahakam hulu",
+      "kab mahakam hulu"
+    ]
+  },
+  {
+    "name": "Kota Balikpapan",
+    "provinsi": "Kalimantan Timur",
+    "type": "kota",
+    "lat": -1.1667,
+    "lng": 116.8833,
+    "aliases": [
+      "balikpapan",
+      "kota balikpapan"
+    ]
+  },
+  {
+    "name": "Kota Samarinda",
+    "provinsi": "Kalimantan Timur",
+    "type": "kota",
+    "lat": -0.4333,
+    "lng": 117.1833,
+    "aliases": [
+      "samarinda",
+      "kota samarinda"
+    ]
+  },
+  {
+    "name": "Kota Bontang",
+    "provinsi": "Kalimantan Timur",
+    "type": "kota",
+    "lat": 0.1253,
+    "lng": 117.496,
+    "aliases": [
+      "bontang",
+      "kota bontang"
+    ]
+  },
+  {
+    "name": "Kab. Malinau",
+    "provinsi": "Kalimantan Utara",
+    "type": "kab",
+    "lat": 2.45,
+    "lng": 115.6833,
+    "aliases": [
+      "malinau",
+      "kabupaten malinau",
+      "kab. malinau",
+      "kab malinau"
+    ]
+  },
+  {
+    "name": "Kab. Bulungan",
+    "provinsi": "Kalimantan Utara",
+    "type": "kab",
+    "lat": 3,
+    "lng": 117.1667,
+    "aliases": [
+      "bulungan",
+      "kabupaten bulungan",
+      "kab. bulungan",
+      "kab bulungan"
+    ]
+  },
+  {
+    "name": "Kab. Tana Tidung",
+    "provinsi": "Kalimantan Utara",
+    "type": "kab",
+    "lat": 3.55,
+    "lng": 117.25,
+    "aliases": [
+      "tana tidung",
+      "kabupaten tana tidung",
+      "kab. tana tidung",
+      "kab tana tidung"
+    ]
+  },
+  {
+    "name": "Kab. Nunukan",
+    "provinsi": "Kalimantan Utara",
+    "type": "kab",
+    "lat": 4.1333,
+    "lng": 116.7,
+    "aliases": [
+      "nunukan",
+      "kabupaten nunukan",
+      "kab. nunukan",
+      "kab nunukan"
+    ]
+  },
+  {
+    "name": "Kota Tarakan",
+    "provinsi": "Kalimantan Utara",
+    "type": "kota",
+    "lat": 3.3667,
+    "lng": 117.6,
+    "aliases": [
+      "tarakan",
+      "kota tarakan"
+    ]
+  },
+  {
+    "name": "Kab. Bolaang Mongondow",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 0.75,
+    "lng": 124.0833,
+    "aliases": [
+      "bolaang mongondow",
+      "kabupaten bolaang mongondow",
+      "kab. bolaang mongondow",
+      "kab bolaang mongondow",
+      "bolmong"
+    ]
+  },
+  {
+    "name": "Kab. Minahasa",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 1.2537,
+    "lng": 124.83,
+    "aliases": [
+      "minahasa",
+      "kabupaten minahasa",
+      "kab. minahasa",
+      "kab minahasa"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Sangihe",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 3.5,
+    "lng": 125.55,
+    "aliases": [
+      "kepulauan sangihe",
+      "kabupaten kepulauan sangihe",
+      "kab. kepulauan sangihe",
+      "kab kepulauan sangihe",
+      "kep. sangihe"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Talaud",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 4.3118,
+    "lng": 126.7809,
+    "aliases": [
+      "kepulauan talaud",
+      "kabupaten kepulauan talaud",
+      "kab. kepulauan talaud",
+      "kab kepulauan talaud",
+      "kep. talaud"
+    ]
+  },
+  {
+    "name": "Kab. Minahasa Selatan",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 1.2129,
+    "lng": 124.5971,
+    "aliases": [
+      "minahasa selatan",
+      "kabupaten minahasa selatan",
+      "kab. minahasa selatan",
+      "kab minahasa selatan"
+    ]
+  },
+  {
+    "name": "Kab. Minahasa Utara",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 1.4025,
+    "lng": 124.96,
+    "aliases": [
+      "minahasa utara",
+      "kabupaten minahasa utara",
+      "kab. minahasa utara",
+      "kab minahasa utara"
+    ]
+  },
+  {
+    "name": "Kab. Bolaang Mongondow Utara",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 0.7853,
+    "lng": 123.4177,
+    "aliases": [
+      "bolaang mongondow utara",
+      "kabupaten bolaang mongondow utara",
+      "kab. bolaang mongondow utara",
+      "kab bolaang mongondow utara",
+      "bolmong utara"
+    ]
+  },
+  {
+    "name": "Kab. Siau Tagulandang Biaro",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 2.1173,
+    "lng": 125.3751,
+    "aliases": [
+      "siau tagulandang biaro",
+      "kabupaten siau tagulandang biaro",
+      "kab. siau tagulandang biaro",
+      "kab siau tagulandang biaro"
+    ]
+  },
+  {
+    "name": "Kab. Minahasa Tenggara",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 1.0563,
+    "lng": 124.7925,
+    "aliases": [
+      "minahasa tenggara",
+      "kabupaten minahasa tenggara",
+      "kab. minahasa tenggara",
+      "kab minahasa tenggara"
+    ]
+  },
+  {
+    "name": "Kab. Bolaang Mongondow Selatan",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 0.4091,
+    "lng": 123.7596,
+    "aliases": [
+      "bolaang mongondow selatan",
+      "kabupaten bolaang mongondow selatan",
+      "kab. bolaang mongondow selatan",
+      "kab bolaang mongondow selatan",
+      "bolmong selatan"
+    ]
+  },
+  {
+    "name": "Kab. Bolaang Mongondow Timur",
+    "provinsi": "Sulawesi Utara",
+    "type": "kab",
+    "lat": 0.7207,
+    "lng": 124.5026,
+    "aliases": [
+      "bolaang mongondow timur",
+      "kabupaten bolaang mongondow timur",
+      "kab. bolaang mongondow timur",
+      "kab bolaang mongondow timur",
+      "bolmong timur"
+    ]
+  },
+  {
+    "name": "Kota Manado",
+    "provinsi": "Sulawesi Utara",
+    "type": "kota",
+    "lat": 1.5167,
+    "lng": 124.8833,
+    "aliases": [
+      "manado",
+      "kota manado"
+    ]
+  },
+  {
+    "name": "Kota Bitung",
+    "provinsi": "Sulawesi Utara",
+    "type": "kota",
+    "lat": 1.4833,
+    "lng": 125.15,
+    "aliases": [
+      "bitung",
+      "kota bitung"
+    ]
+  },
+  {
+    "name": "Kota Tomohon",
+    "provinsi": "Sulawesi Utara",
+    "type": "kota",
+    "lat": 1.3131,
+    "lng": 124.834,
+    "aliases": [
+      "tomohon",
+      "kota tomohon"
+    ]
+  },
+  {
+    "name": "Kota Kotamobagu",
+    "provinsi": "Sulawesi Utara",
+    "type": "kota",
+    "lat": 0.6892,
+    "lng": 124.3268,
+    "aliases": [
+      "kotamobagu",
+      "kota kotamobagu"
+    ]
+  },
+  {
+    "name": "Kab. Banggai Kepulauan",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.6424,
+    "lng": 123.5488,
+    "aliases": [
+      "banggai kepulauan",
+      "kabupaten banggai kepulauan",
+      "kab. banggai kepulauan",
+      "kab banggai kepulauan"
+    ]
+  },
+  {
+    "name": "Kab. Banggai",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.2835,
+    "lng": 122.8892,
+    "aliases": [
+      "banggai",
+      "kabupaten banggai",
+      "kab. banggai",
+      "kab banggai"
+    ]
+  },
+  {
+    "name": "Kab. Morowali",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.8934,
+    "lng": 121.2547,
+    "aliases": [
+      "morowali",
+      "kabupaten morowali",
+      "kab. morowali",
+      "kab morowali"
+    ]
+  },
+  {
+    "name": "Kab. Poso",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.65,
+    "lng": 120.5,
+    "aliases": [
+      "poso",
+      "kabupaten poso",
+      "kab. poso",
+      "kab poso"
+    ]
+  },
+  {
+    "name": "Kab. Donggala",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -0.5833,
+    "lng": 119.85,
+    "aliases": [
+      "donggala",
+      "kabupaten donggala",
+      "kab. donggala",
+      "kab donggala"
+    ]
+  },
+  {
+    "name": "Kab. Toli-Toli",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": 1.3086,
+    "lng": 120.8864,
+    "aliases": [
+      "toli-toli",
+      "kabupaten toli-toli",
+      "kab. toli-toli",
+      "kab toli-toli",
+      "toli toli",
+      "tolitoli"
+    ]
+  },
+  {
+    "name": "Kab. Buol",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": 0.75,
+    "lng": 120.75,
+    "aliases": [
+      "buol",
+      "kabupaten buol",
+      "kab. buol",
+      "kab buol"
+    ]
+  },
+  {
+    "name": "Kab. Parigi Moutong",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": 0.3368,
+    "lng": 120.1784,
+    "aliases": [
+      "parigi moutong",
+      "kabupaten parigi moutong",
+      "kab. parigi moutong",
+      "kab parigi moutong"
+    ]
+  },
+  {
+    "name": "Kab. Tojo Una-Una",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.2036,
+    "lng": 121.482,
+    "aliases": [
+      "tojo una-una",
+      "kabupaten tojo una-una",
+      "kab. tojo una-una",
+      "kab tojo una-una",
+      "tojo una una"
+    ]
+  },
+  {
+    "name": "Kab. Sigi",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.385,
+    "lng": 119.9669,
+    "aliases": [
+      "sigi",
+      "kabupaten sigi",
+      "kab. sigi",
+      "kab sigi"
+    ]
+  },
+  {
+    "name": "Kab. Banggai Laut",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.6184,
+    "lng": 123.4939,
+    "aliases": [
+      "banggai laut",
+      "kabupaten banggai laut",
+      "kab. banggai laut",
+      "kab banggai laut"
+    ]
+  },
+  {
+    "name": "Kab. Morowali Utara",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kab",
+    "lat": -1.7207,
+    "lng": 121.2465,
+    "aliases": [
+      "morowali utara",
+      "kabupaten morowali utara",
+      "kab. morowali utara",
+      "kab morowali utara"
+    ]
+  },
+  {
+    "name": "Kota Palu",
+    "provinsi": "Sulawesi Tengah",
+    "type": "kota",
+    "lat": -0.8697,
+    "lng": 119.9,
+    "aliases": [
+      "palu",
+      "kota palu"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Selayar",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -6.8167,
+    "lng": 120.8,
+    "aliases": [
+      "kepulauan selayar",
+      "kabupaten kepulauan selayar",
+      "kab. kepulauan selayar",
+      "kab kepulauan selayar",
+      "kep. selayar"
+    ]
+  },
+  {
+    "name": "Kab. Bulukumba",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.4167,
+    "lng": 120.2333,
+    "aliases": [
+      "bulukumba",
+      "kabupaten bulukumba",
+      "kab. bulukumba",
+      "kab bulukumba"
+    ]
+  },
+  {
+    "name": "Kab. Bantaeng",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.4833,
+    "lng": 119.9833,
+    "aliases": [
+      "bantaeng",
+      "kabupaten bantaeng",
+      "kab. bantaeng",
+      "kab bantaeng"
+    ]
+  },
+  {
+    "name": "Kab. Jeneponto",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.6333,
+    "lng": 119.7333,
+    "aliases": [
+      "jeneponto",
+      "kabupaten jeneponto",
+      "kab. jeneponto",
+      "kab jeneponto"
+    ]
+  },
+  {
+    "name": "Kab. Takalar",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.4167,
+    "lng": 119.5167,
+    "aliases": [
+      "takalar",
+      "kabupaten takalar",
+      "kab. takalar",
+      "kab takalar"
+    ]
+  },
+  {
+    "name": "Kab. Gowa",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.3167,
+    "lng": 119.75,
+    "aliases": [
+      "gowa",
+      "kabupaten gowa",
+      "kab. gowa",
+      "kab gowa"
+    ]
+  },
+  {
+    "name": "Kab. Sinjai",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.2167,
+    "lng": 120.15,
+    "aliases": [
+      "sinjai",
+      "kabupaten sinjai",
+      "kab. sinjai",
+      "kab sinjai"
+    ]
+  },
+  {
+    "name": "Kab. Maros",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -5.05,
+    "lng": 119.7167,
+    "aliases": [
+      "maros",
+      "kabupaten maros",
+      "kab. maros",
+      "kab maros"
+    ]
+  },
+  {
+    "name": "Kab. Pangkajene dan Kepulauan",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -4.7827,
+    "lng": 119.5506,
+    "aliases": [
+      "pangkajene dan kepulauan",
+      "kabupaten pangkajene dan kepulauan",
+      "kab. pangkajene dan kepulauan",
+      "kab pangkajene dan kepulauan",
+      "pangkep"
+    ]
+  },
+  {
+    "name": "Kab. Barru",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -4.4333,
+    "lng": 119.6833,
+    "aliases": [
+      "barru",
+      "kabupaten barru",
+      "kab. barru",
+      "kab barru"
+    ]
+  },
+  {
+    "name": "Kab. Bone",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -4.7,
+    "lng": 120.1333,
+    "aliases": [
+      "bone",
+      "kabupaten bone",
+      "kab. bone",
+      "kab bone"
+    ]
+  },
+  {
+    "name": "Kab. Soppeng",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -4.3842,
+    "lng": 119.89,
+    "aliases": [
+      "soppeng",
+      "kabupaten soppeng",
+      "kab. soppeng",
+      "kab soppeng"
+    ]
+  },
+  {
+    "name": "Kab. Wajo",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -4,
+    "lng": 120.1667,
+    "aliases": [
+      "wajo",
+      "kabupaten wajo",
+      "kab. wajo",
+      "kab wajo"
+    ]
+  },
+  {
+    "name": "Kab. Sidenreng Rappang",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -3.85,
+    "lng": 119.9667,
+    "aliases": [
+      "sidenreng rappang",
+      "kabupaten sidenreng rappang",
+      "kab. sidenreng rappang",
+      "kab sidenreng rappang"
+    ]
+  },
+  {
+    "name": "Kab. Pinrang",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -3.6167,
+    "lng": 119.6,
+    "aliases": [
+      "pinrang",
+      "kabupaten pinrang",
+      "kab. pinrang",
+      "kab pinrang"
+    ]
+  },
+  {
+    "name": "Kab. Enrekang",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -3.5,
+    "lng": 119.8667,
+    "aliases": [
+      "enrekang",
+      "kabupaten enrekang",
+      "kab. enrekang",
+      "kab enrekang"
+    ]
+  },
+  {
+    "name": "Kab. Luwu",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -2.5577,
+    "lng": 121.3242,
+    "aliases": [
+      "luwu",
+      "kabupaten luwu",
+      "kab. luwu",
+      "kab luwu"
+    ]
+  },
+  {
+    "name": "Kab. Tana Toraja",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -3.0024,
+    "lng": 119.7965,
+    "aliases": [
+      "tana toraja",
+      "kabupaten tana toraja",
+      "kab. tana toraja",
+      "kab tana toraja"
+    ]
+  },
+  {
+    "name": "Kab. Luwu Utara",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -2.6,
+    "lng": 120.25,
+    "aliases": [
+      "luwu utara",
+      "kabupaten luwu utara",
+      "kab. luwu utara",
+      "kab luwu utara"
+    ]
+  },
+  {
+    "name": "Kab. Luwu Timur",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -2.5096,
+    "lng": 120.3978,
+    "aliases": [
+      "luwu timur",
+      "kabupaten luwu timur",
+      "kab. luwu timur",
+      "kab luwu timur"
+    ]
+  },
+  {
+    "name": "Kab. Toraja Utara",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kab",
+    "lat": -2.9274,
+    "lng": 119.7922,
+    "aliases": [
+      "toraja utara",
+      "kabupaten toraja utara",
+      "kab. toraja utara",
+      "kab toraja utara"
+    ]
+  },
+  {
+    "name": "Kota Makassar",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kota",
+    "lat": -5.15,
+    "lng": 119.45,
+    "aliases": [
+      "makassar",
+      "kota makassar"
+    ]
+  },
+  {
+    "name": "Kota Pare-Pare",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kota",
+    "lat": -4.0333,
+    "lng": 119.65,
+    "aliases": [
+      "pare-pare",
+      "kota pare-pare"
+    ]
+  },
+  {
+    "name": "Kota Palopo",
+    "provinsi": "Sulawesi Selatan",
+    "type": "kota",
+    "lat": -2.9784,
+    "lng": 120.1108,
+    "aliases": [
+      "palopo",
+      "kota palopo"
+    ]
+  },
+  {
+    "name": "Kab. Buton",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -5.3167,
+    "lng": 122.5833,
+    "aliases": [
+      "buton",
+      "kabupaten buton",
+      "kab. buton",
+      "kab buton"
+    ]
+  },
+  {
+    "name": "Kab. Muna",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.9667,
+    "lng": 122.6667,
+    "aliases": [
+      "muna",
+      "kabupaten muna",
+      "kab. muna",
+      "kab muna"
+    ]
+  },
+  {
+    "name": "Kab. Konawe",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -3.9172,
+    "lng": 122.0882,
+    "aliases": [
+      "konawe",
+      "kabupaten konawe",
+      "kab. konawe",
+      "kab konawe"
+    ]
+  },
+  {
+    "name": "Kab. Kolaka",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.0833,
+    "lng": 121.6667,
+    "aliases": [
+      "kolaka",
+      "kabupaten kolaka",
+      "kab. kolaka",
+      "kab kolaka"
+    ]
+  },
+  {
+    "name": "Kab. Konawe Selatan",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.1919,
+    "lng": 122.4485,
+    "aliases": [
+      "konawe selatan",
+      "kabupaten konawe selatan",
+      "kab. konawe selatan",
+      "kab konawe selatan"
+    ]
+  },
+  {
+    "name": "Kab. Bombana",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.6257,
+    "lng": 121.8164,
+    "aliases": [
+      "bombana",
+      "kabupaten bombana",
+      "kab. bombana",
+      "kab bombana"
+    ]
+  },
+  {
+    "name": "Kab. Wakatobi",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -5.3193,
+    "lng": 123.5948,
+    "aliases": [
+      "wakatobi",
+      "kabupaten wakatobi",
+      "kab. wakatobi",
+      "kab wakatobi"
+    ]
+  },
+  {
+    "name": "Kab. Kolaka Utara",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -3.1045,
+    "lng": 121.1243,
+    "aliases": [
+      "kolaka utara",
+      "kabupaten kolaka utara",
+      "kab. kolaka utara",
+      "kab kolaka utara"
+    ]
+  },
+  {
+    "name": "Kab. Buton Utara",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -5.0146,
+    "lng": 122.9301,
+    "aliases": [
+      "buton utara",
+      "kabupaten buton utara",
+      "kab. buton utara",
+      "kab buton utara"
+    ]
+  },
+  {
+    "name": "Kab. Konawe Utara",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -3.4155,
+    "lng": 121.9908,
+    "aliases": [
+      "konawe utara",
+      "kabupaten konawe utara",
+      "kab. konawe utara",
+      "kab konawe utara"
+    ]
+  },
+  {
+    "name": "Kab. Kolaka Timur",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.0181,
+    "lng": 121.8617,
+    "aliases": [
+      "kolaka timur",
+      "kabupaten kolaka timur",
+      "kab. kolaka timur",
+      "kab kolaka timur"
+    ]
+  },
+  {
+    "name": "Kab. Konawe Kepulauan",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.1166,
+    "lng": 123.1018,
+    "aliases": [
+      "konawe kepulauan",
+      "kabupaten konawe kepulauan",
+      "kab. konawe kepulauan",
+      "kab konawe kepulauan"
+    ]
+  },
+  {
+    "name": "Kab. Muna Barat",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -4.8333,
+    "lng": 122.4833,
+    "aliases": [
+      "muna barat",
+      "kabupaten muna barat",
+      "kab. muna barat",
+      "kab muna barat"
+    ]
+  },
+  {
+    "name": "Kab. Buton Tengah",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -5.3167,
+    "lng": 122.3333,
+    "aliases": [
+      "buton tengah",
+      "kabupaten buton tengah",
+      "kab. buton tengah",
+      "kab buton tengah"
+    ]
+  },
+  {
+    "name": "Kab. Buton Selatan",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kab",
+    "lat": -5.5667,
+    "lng": 122.7,
+    "aliases": [
+      "buton selatan",
+      "kabupaten buton selatan",
+      "kab. buton selatan",
+      "kab buton selatan"
+    ]
+  },
+  {
+    "name": "Kota Kendari",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kota",
+    "lat": -3.9833,
+    "lng": 122.5,
+    "aliases": [
+      "kendari",
+      "kota kendari"
+    ]
+  },
+  {
+    "name": "Kota Baubau",
+    "provinsi": "Sulawesi Tenggara",
+    "type": "kota",
+    "lat": -5.477,
+    "lng": 122.6166,
+    "aliases": [
+      "baubau",
+      "kota baubau"
+    ]
+  },
+  {
+    "name": "Kab. Boalemo",
+    "provinsi": "Gorontalo",
+    "type": "kab",
+    "lat": 0.6269,
+    "lng": 122.3568,
+    "aliases": [
+      "boalemo",
+      "kabupaten boalemo",
+      "kab. boalemo",
+      "kab boalemo"
+    ]
+  },
+  {
+    "name": "Kab. Gorontalo",
+    "provinsi": "Gorontalo",
+    "type": "kab",
+    "lat": 0.5728,
+    "lng": 122.2337,
+    "aliases": [
+      "gorontalo",
+      "kabupaten gorontalo",
+      "kab. gorontalo",
+      "kab gorontalo"
+    ]
+  },
+  {
+    "name": "Kab. Pohuwato",
+    "provinsi": "Gorontalo",
+    "type": "kab",
+    "lat": 0.7098,
+    "lng": 121.5958,
+    "aliases": [
+      "pohuwato",
+      "kabupaten pohuwato",
+      "kab. pohuwato",
+      "kab pohuwato"
+    ]
+  },
+  {
+    "name": "Kab. Bone Bolango",
+    "provinsi": "Gorontalo",
+    "type": "kab",
+    "lat": 0.503,
+    "lng": 123.275,
+    "aliases": [
+      "bone bolango",
+      "kabupaten bone bolango",
+      "kab. bone bolango",
+      "kab bone bolango"
+    ]
+  },
+  {
+    "name": "Kab. Gorontalo Utara",
+    "provinsi": "Gorontalo",
+    "type": "kab",
+    "lat": 0.77,
+    "lng": 122.3167,
+    "aliases": [
+      "gorontalo utara",
+      "kabupaten gorontalo utara",
+      "kab. gorontalo utara",
+      "kab gorontalo utara"
+    ]
+  },
+  {
+    "name": "Kota Gorontalo",
+    "provinsi": "Gorontalo",
+    "type": "kota",
+    "lat": 0.5333,
+    "lng": 123.1,
+    "aliases": [
+      "gorontalo",
+      "kota gorontalo"
+    ]
+  },
+  {
+    "name": "Kab. Majene",
+    "provinsi": "Sulawesi Barat",
+    "type": "kab",
+    "lat": -3.15,
+    "lng": 118.8667,
+    "aliases": [
+      "majene",
+      "kabupaten majene",
+      "kab. majene",
+      "kab majene"
+    ]
+  },
+  {
+    "name": "Kab. Polewali Mandar",
+    "provinsi": "Sulawesi Barat",
+    "type": "kab",
+    "lat": -3.3,
+    "lng": 119.1667,
+    "aliases": [
+      "polewali mandar",
+      "kabupaten polewali mandar",
+      "kab. polewali mandar",
+      "kab polewali mandar"
+    ]
+  },
+  {
+    "name": "Kab. Mamasa",
+    "provinsi": "Sulawesi Barat",
+    "type": "kab",
+    "lat": -2.9649,
+    "lng": 119.3063,
+    "aliases": [
+      "mamasa",
+      "kabupaten mamasa",
+      "kab. mamasa",
+      "kab mamasa"
+    ]
+  },
+  {
+    "name": "Kab. Mamuju",
+    "provinsi": "Sulawesi Barat",
+    "type": "kab",
+    "lat": -2.5,
+    "lng": 119.4167,
+    "aliases": [
+      "mamuju",
+      "kabupaten mamuju",
+      "kab. mamuju",
+      "kab mamuju"
+    ]
+  },
+  {
+    "name": "Kab. Mamuju Utara",
+    "provinsi": "Sulawesi Barat",
+    "type": "kab",
+    "lat": -1.5164,
+    "lng": 119.4214,
+    "aliases": [
+      "mamuju utara",
+      "kabupaten mamuju utara",
+      "kab. mamuju utara",
+      "kab mamuju utara"
+    ]
+  },
+  {
+    "name": "Kab. Mamuju Tengah",
+    "provinsi": "Sulawesi Barat",
+    "type": "kab",
+    "lat": -2.8212,
+    "lng": 119.2662,
+    "aliases": [
+      "mamuju tengah",
+      "kabupaten mamuju tengah",
+      "kab. mamuju tengah",
+      "kab mamuju tengah"
+    ]
+  },
+  {
+    "name": "Kab. Maluku Tenggara Barat",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -7.6119,
+    "lng": 131.38,
+    "aliases": [
+      "maluku tenggara barat",
+      "kabupaten maluku tenggara barat",
+      "kab. maluku tenggara barat",
+      "kab maluku tenggara barat"
+    ]
+  },
+  {
+    "name": "Kab. Maluku Tenggara",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -5.75,
+    "lng": 132.7333,
+    "aliases": [
+      "maluku tenggara",
+      "kabupaten maluku tenggara",
+      "kab. maluku tenggara",
+      "kab maluku tenggara"
+    ]
+  },
+  {
+    "name": "Kab. Maluku Tengah",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -3.2917,
+    "lng": 128.9675,
+    "aliases": [
+      "maluku tengah",
+      "kabupaten maluku tengah",
+      "kab. maluku tengah",
+      "kab maluku tengah"
+    ]
+  },
+  {
+    "name": "Kab. Buru",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -3.3277,
+    "lng": 126.6841,
+    "aliases": [
+      "buru",
+      "kabupaten buru",
+      "kab. buru",
+      "kab buru"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Aru",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -6.1706,
+    "lng": 134.4699,
+    "aliases": [
+      "kepulauan aru",
+      "kabupaten kepulauan aru",
+      "kab. kepulauan aru",
+      "kab kepulauan aru",
+      "kep. aru"
+    ]
+  },
+  {
+    "name": "Kab. Seram Bagian Barat",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -3.1027,
+    "lng": 128.43,
+    "aliases": [
+      "seram bagian barat",
+      "kabupaten seram bagian barat",
+      "kab. seram bagian barat",
+      "kab seram bagian barat"
+    ]
+  },
+  {
+    "name": "Kab. Seram Bagian Timur",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -3.3985,
+    "lng": 130.3917,
+    "aliases": [
+      "seram bagian timur",
+      "kabupaten seram bagian timur",
+      "kab. seram bagian timur",
+      "kab seram bagian timur"
+    ]
+  },
+  {
+    "name": "Kab. Maluku Barat Daya",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -7.8296,
+    "lng": 126.1739,
+    "aliases": [
+      "maluku barat daya",
+      "kabupaten maluku barat daya",
+      "kab. maluku barat daya",
+      "kab maluku barat daya"
+    ]
+  },
+  {
+    "name": "Kab. Buru Selatan",
+    "provinsi": "Maluku",
+    "type": "kab",
+    "lat": -3.5219,
+    "lng": 126.5927,
+    "aliases": [
+      "buru selatan",
+      "kabupaten buru selatan",
+      "kab. buru selatan",
+      "kab buru selatan"
+    ]
+  },
+  {
+    "name": "Kota Ambon",
+    "provinsi": "Maluku",
+    "type": "kota",
+    "lat": -3.7,
+    "lng": 128.1833,
+    "aliases": [
+      "ambon",
+      "kota ambon"
+    ]
+  },
+  {
+    "name": "Kota Tual",
+    "provinsi": "Maluku",
+    "type": "kota",
+    "lat": -5.643,
+    "lng": 132.7493,
+    "aliases": [
+      "tual",
+      "kota tual"
+    ]
+  },
+  {
+    "name": "Kab. Halmahera Barat",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": 1.4171,
+    "lng": 127.5526,
+    "aliases": [
+      "halmahera barat",
+      "kabupaten halmahera barat",
+      "kab. halmahera barat",
+      "kab halmahera barat"
+    ]
+  },
+  {
+    "name": "Kab. Halmahera Tengah",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": 0.4806,
+    "lng": 128.25,
+    "aliases": [
+      "halmahera tengah",
+      "kabupaten halmahera tengah",
+      "kab. halmahera tengah",
+      "kab halmahera tengah"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Sula",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": -1.8646,
+    "lng": 125.6905,
+    "aliases": [
+      "kepulauan sula",
+      "kabupaten kepulauan sula",
+      "kab. kepulauan sula",
+      "kab kepulauan sula",
+      "kep. sula"
+    ]
+  },
+  {
+    "name": "Kab. Halmahera Selatan",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": -0.3955,
+    "lng": 127.9083,
+    "aliases": [
+      "halmahera selatan",
+      "kabupaten halmahera selatan",
+      "kab. halmahera selatan",
+      "kab halmahera selatan"
+    ]
+  },
+  {
+    "name": "Kab. Halmahera Utara",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": 1.7319,
+    "lng": 128.0078,
+    "aliases": [
+      "halmahera utara",
+      "kabupaten halmahera utara",
+      "kab. halmahera utara",
+      "kab halmahera utara"
+    ]
+  },
+  {
+    "name": "Kab. Halmahera Timur",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": 1.3352,
+    "lng": 128.4863,
+    "aliases": [
+      "halmahera timur",
+      "kabupaten halmahera timur",
+      "kab. halmahera timur",
+      "kab halmahera timur"
+    ]
+  },
+  {
+    "name": "Kab. Pulau Morotai",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": 2.1992,
+    "lng": 128.4055,
+    "aliases": [
+      "pulau morotai",
+      "kabupaten pulau morotai",
+      "kab. pulau morotai",
+      "kab pulau morotai"
+    ]
+  },
+  {
+    "name": "Kab. Pulau Taliabu",
+    "provinsi": "Maluku Utara",
+    "type": "kab",
+    "lat": -1.8458,
+    "lng": 124.7899,
+    "aliases": [
+      "pulau taliabu",
+      "kabupaten pulau taliabu",
+      "kab. pulau taliabu",
+      "kab pulau taliabu"
+    ]
+  },
+  {
+    "name": "Kota Ternate",
+    "provinsi": "Maluku Utara",
+    "type": "kota",
+    "lat": 0.8962,
+    "lng": 127.3102,
+    "aliases": [
+      "ternate",
+      "kota ternate"
+    ]
+  },
+  {
+    "name": "Kota Tidore Kepulauan",
+    "provinsi": "Maluku Utara",
+    "type": "kota",
+    "lat": 0.6096,
+    "lng": 127.5698,
+    "aliases": [
+      "tidore kepulauan",
+      "kota tidore kepulauan"
+    ]
+  },
+  {
+    "name": "Kab. Fak-Fak",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -2.9264,
+    "lng": 132.2961,
+    "aliases": [
+      "fak-fak",
+      "kabupaten fak-fak",
+      "kab. fak-fak",
+      "kab fak-fak"
+    ]
+  },
+  {
+    "name": "Kab. Kaimana",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -3.6609,
+    "lng": 133.7745,
+    "aliases": [
+      "kaimana",
+      "kabupaten kaimana",
+      "kab. kaimana",
+      "kab kaimana"
+    ]
+  },
+  {
+    "name": "Kab. Teluk Wondama",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -2.7,
+    "lng": 134.5,
+    "aliases": [
+      "teluk wondama",
+      "kabupaten teluk wondama",
+      "kab. teluk wondama",
+      "kab teluk wondama"
+    ]
+  },
+  {
+    "name": "Kab. Teluk Bintuni",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -1.8804,
+    "lng": 133.3311,
+    "aliases": [
+      "teluk bintuni",
+      "kabupaten teluk bintuni",
+      "kab. teluk bintuni",
+      "kab teluk bintuni"
+    ]
+  },
+  {
+    "name": "Kab. Manokwari",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -0.9,
+    "lng": 133.75,
+    "aliases": [
+      "manokwari",
+      "kabupaten manokwari",
+      "kab. manokwari",
+      "kab manokwari"
+    ]
+  },
+  {
+    "name": "Kab. Sorong Selatan",
+    "provinsi": "Papua Barat Daya",
+    "type": "kab",
+    "lat": -1.505,
+    "lng": 132.2864,
+    "aliases": [
+      "sorong selatan",
+      "kabupaten sorong selatan",
+      "kab. sorong selatan",
+      "kab sorong selatan"
+    ]
+  },
+  {
+    "name": "Kab. Sorong",
+    "provinsi": "Papua Barat Daya",
+    "type": "kab",
+    "lat": -1.1667,
+    "lng": 131.5,
+    "aliases": [
+      "sorong",
+      "kabupaten sorong",
+      "kab. sorong",
+      "kab sorong"
+    ]
+  },
+  {
+    "name": "Kab. Raja Ampat",
+    "provinsi": "Papua Barat Daya",
+    "type": "kab",
+    "lat": -0.5,
+    "lng": 130,
+    "aliases": [
+      "raja ampat",
+      "kabupaten raja ampat",
+      "kab. raja ampat",
+      "kab raja ampat"
+    ]
+  },
+  {
+    "name": "Kab. Tambrauw",
+    "provinsi": "Papua Barat Daya",
+    "type": "kab",
+    "lat": -0.6051,
+    "lng": 132.4896,
+    "aliases": [
+      "tambrauw",
+      "kabupaten tambrauw",
+      "kab. tambrauw",
+      "kab tambrauw"
+    ]
+  },
+  {
+    "name": "Kab. Maybrat",
+    "provinsi": "Papua Barat Daya",
+    "type": "kab",
+    "lat": -1.2155,
+    "lng": 132.3509,
+    "aliases": [
+      "maybrat",
+      "kabupaten maybrat",
+      "kab. maybrat",
+      "kab maybrat"
+    ]
+  },
+  {
+    "name": "Kab. Manokwari Selatan",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -1.0798,
+    "lng": 133.9673,
+    "aliases": [
+      "manokwari selatan",
+      "kabupaten manokwari selatan",
+      "kab. manokwari selatan",
+      "kab manokwari selatan"
+    ]
+  },
+  {
+    "name": "Kab. Pegunungan Arfak",
+    "provinsi": "Papua Barat",
+    "type": "kab",
+    "lat": -0.9352,
+    "lng": 133.8959,
+    "aliases": [
+      "pegunungan arfak",
+      "kabupaten pegunungan arfak",
+      "kab. pegunungan arfak",
+      "kab pegunungan arfak"
+    ]
+  },
+  {
+    "name": "Kota Sorong",
+    "provinsi": "Papua Barat Daya",
+    "type": "kota",
+    "lat": -0.8651,
+    "lng": 131.2515,
+    "aliases": [
+      "sorong",
+      "kota sorong"
+    ]
+  },
+  {
+    "name": "Kab. Merauke",
+    "provinsi": "Papua Selatan",
+    "type": "kab",
+    "lat": -7.6667,
+    "lng": 139.6667,
+    "aliases": [
+      "merauke",
+      "kabupaten merauke",
+      "kab. merauke",
+      "kab merauke"
+    ]
+  },
+  {
+    "name": "Kab. Jayawijaya",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -4.0833,
+    "lng": 139.0833,
+    "aliases": [
+      "jayawijaya",
+      "kabupaten jayawijaya",
+      "kab. jayawijaya",
+      "kab jayawijaya"
+    ]
+  },
+  {
+    "name": "Kab. Jayapura",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -3,
+    "lng": 139.95,
+    "aliases": [
+      "jayapura",
+      "kabupaten jayapura",
+      "kab. jayapura",
+      "kab jayapura"
+    ]
+  },
+  {
+    "name": "Kab. Nabire",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -3.5402,
+    "lng": 135.5551,
+    "aliases": [
+      "nabire",
+      "kabupaten nabire",
+      "kab. nabire",
+      "kab nabire"
+    ]
+  },
+  {
+    "name": "Kab. Kepulauan Yapen",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -1.7877,
+    "lng": 136.2772,
+    "aliases": [
+      "kepulauan yapen",
+      "kabupaten kepulauan yapen",
+      "kab. kepulauan yapen",
+      "kab kepulauan yapen",
+      "kep. yapen"
+    ]
+  },
+  {
+    "name": "Kab. Biak Numfor",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -1.0333,
+    "lng": 136,
+    "aliases": [
+      "biak numfor",
+      "kabupaten biak numfor",
+      "kab. biak numfor",
+      "kab biak numfor"
+    ]
+  },
+  {
+    "name": "Kab. Paniai",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -3.9,
+    "lng": 136.6,
+    "aliases": [
+      "paniai",
+      "kabupaten paniai",
+      "kab. paniai",
+      "kab paniai"
+    ]
+  },
+  {
+    "name": "Kab. Puncak Jaya",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -3.6724,
+    "lng": 137.439,
+    "aliases": [
+      "puncak jaya",
+      "kabupaten puncak jaya",
+      "kab. puncak jaya",
+      "kab puncak jaya"
+    ]
+  },
+  {
+    "name": "Kab. Mimika",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -4.5436,
+    "lng": 136.5656,
+    "aliases": [
+      "mimika",
+      "kabupaten mimika",
+      "kab. mimika",
+      "kab mimika"
+    ]
+  },
+  {
+    "name": "Kab. Boven Digoel",
+    "provinsi": "Papua Selatan",
+    "type": "kab",
+    "lat": -5.7052,
+    "lng": 140.3635,
+    "aliases": [
+      "boven digoel",
+      "kabupaten boven digoel",
+      "kab. boven digoel",
+      "kab boven digoel"
+    ]
+  },
+  {
+    "name": "Kab. Mappi",
+    "provinsi": "Papua Selatan",
+    "type": "kab",
+    "lat": -6.4997,
+    "lng": 139.3444,
+    "aliases": [
+      "mappi",
+      "kabupaten mappi",
+      "kab. mappi",
+      "kab mappi"
+    ]
+  },
+  {
+    "name": "Kab. Asmat",
+    "provinsi": "Papua Selatan",
+    "type": "kab",
+    "lat": -5.3795,
+    "lng": 138.4634,
+    "aliases": [
+      "asmat",
+      "kabupaten asmat",
+      "kab. asmat",
+      "kab asmat"
+    ]
+  },
+  {
+    "name": "Kab. Yahukimo",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -4.604,
+    "lng": 139.584,
+    "aliases": [
+      "yahukimo",
+      "kabupaten yahukimo",
+      "kab. yahukimo",
+      "kab yahukimo"
+    ]
+  },
+  {
+    "name": "Kab. Pegunungan Bintang",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -4.5217,
+    "lng": 140.2954,
+    "aliases": [
+      "pegunungan bintang",
+      "kabupaten pegunungan bintang",
+      "kab. pegunungan bintang",
+      "kab pegunungan bintang"
+    ]
+  },
+  {
+    "name": "Kab. Tolikara",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -3.4266,
+    "lng": 137.417,
+    "aliases": [
+      "tolikara",
+      "kabupaten tolikara",
+      "kab. tolikara",
+      "kab tolikara"
+    ]
+  },
+  {
+    "name": "Kab. Sarmi",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -2.4167,
+    "lng": 139.0833,
+    "aliases": [
+      "sarmi",
+      "kabupaten sarmi",
+      "kab. sarmi",
+      "kab sarmi"
+    ]
+  },
+  {
+    "name": "Kab. Keerom",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -3.3,
+    "lng": 140.6167,
+    "aliases": [
+      "keerom",
+      "kabupaten keerom",
+      "kab. keerom",
+      "kab keerom"
+    ]
+  },
+  {
+    "name": "Kab. Waropen",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -2.286,
+    "lng": 137.0184,
+    "aliases": [
+      "waropen",
+      "kabupaten waropen",
+      "kab. waropen",
+      "kab waropen"
+    ]
+  },
+  {
+    "name": "Kab. Supiori",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -0.7388,
+    "lng": 135.6111,
+    "aliases": [
+      "supiori",
+      "kabupaten supiori",
+      "kab. supiori",
+      "kab supiori"
+    ]
+  },
+  {
+    "name": "Kab. Mamberamo Raya",
+    "provinsi": "Papua",
+    "type": "kab",
+    "lat": -2.2356,
+    "lng": 137.7823,
+    "aliases": [
+      "mamberamo raya",
+      "kabupaten mamberamo raya",
+      "kab. mamberamo raya",
+      "kab mamberamo raya"
+    ]
+  },
+  {
+    "name": "Kab. Nduga",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -4.4509,
+    "lng": 138.1009,
+    "aliases": [
+      "nduga",
+      "kabupaten nduga",
+      "kab. nduga",
+      "kab nduga"
+    ]
+  },
+  {
+    "name": "Kab. Lanny Jaya",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -3.9124,
+    "lng": 138.2877,
+    "aliases": [
+      "lanny jaya",
+      "kabupaten lanny jaya",
+      "kab. lanny jaya",
+      "kab lanny jaya"
+    ]
+  },
+  {
+    "name": "Kab. Mamberamo Tengah",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -2.4606,
+    "lng": 138.4524,
+    "aliases": [
+      "mamberamo tengah",
+      "kabupaten mamberamo tengah",
+      "kab. mamberamo tengah",
+      "kab mamberamo tengah"
+    ]
+  },
+  {
+    "name": "Kab. Yalimo",
+    "provinsi": "Papua Pegunungan",
+    "type": "kab",
+    "lat": -3.8604,
+    "lng": 138.4731,
+    "aliases": [
+      "yalimo",
+      "kabupaten yalimo",
+      "kab. yalimo",
+      "kab yalimo"
+    ]
+  },
+  {
+    "name": "Kab. Puncak",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -4.142,
+    "lng": 137.097,
+    "aliases": [
+      "puncak",
+      "kabupaten puncak",
+      "kab. puncak",
+      "kab puncak"
+    ]
+  },
+  {
+    "name": "Kab. Dogiyai",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -4.0319,
+    "lng": 135.4394,
+    "aliases": [
+      "dogiyai",
+      "kabupaten dogiyai",
+      "kab. dogiyai",
+      "kab dogiyai"
+    ]
+  },
+  {
+    "name": "Kab. Intan Jaya",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -3.4102,
+    "lng": 136.7084,
+    "aliases": [
+      "intan jaya",
+      "kabupaten intan jaya",
+      "kab. intan jaya",
+      "kab intan jaya"
+    ]
+  },
+  {
+    "name": "Kab. Deiyai",
+    "provinsi": "Papua Tengah",
+    "type": "kab",
+    "lat": -3.9474,
+    "lng": 135.9503,
+    "aliases": [
+      "deiyai",
+      "kabupaten deiyai",
+      "kab. deiyai",
+      "kab deiyai"
+    ]
+  },
+  {
+    "name": "Kota Jayapura",
+    "provinsi": "Papua",
+    "type": "kota",
+    "lat": -2.6465,
+    "lng": 140.7778,
+    "aliases": [
+      "jayapura",
+      "kota jayapura"
+    ]
+  }
+]
